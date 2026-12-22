@@ -1,4 +1,4 @@
-# 게시 지시서 (12/23 (수) ~ 12/30 (수))
+# 게시 지시서 (12/23 (수) ~ 1/2 (토))
 
 이 문서대로 **올리기만** 하면 됩니다. 영상, 그림, 문구는 모두 완성본입니다.
 
@@ -40,6 +40,9 @@
 | 12/28 (월) | 20:00 | 릴스 (한국어) | [1228_someone](reels/1228_someone_ko.mp4) | 내 모니터에 누가 산다 |
 | 12/29 (화) | 20:00 | 게시물 6장 | [09](posts/09) | "앉아!" 했는데 이래요 |
 | 12/30 (수) | 20:00 | 릴스 (영어) | [1230_day2_beagle](reels/1230_day2_beagle_en.mp4) | don't move the window / he was sitting there |
+| 12/31 (목) | 20:00 | 릴스 (영어) | [1231_jumps](reels/1231_jumps_en.mp4) | small dog. big jumps. / jumping into the new year |
+| 1/1 (금) | 12:00 | 릴스 (영어) | [0101_sheephat](reels/0101_sheephat_en.mp4) | new year, new hat / year of the sheep, apparently |
+| 1/2 (토) | 20:00 | 릴스 (영어) | [0102_fourcuts](reels/0102_fourcuts_en.mp4) | he insisted on four cuts / which one is your lockscreen? |
 
 ## 날짜별 파일과 캡션
 
@@ -186,4 +189,61 @@ I moved one window. now he won't look at me. how do I apologize?
 3D로 만든 강아지예요. 모바일도 있어요!
 
 #desktoppet #puppy #beagle
+```
+
+### 12/31 (목) 20:00 · 릴스 (영어)
+
+<img src="reels/1231_jumps_cover.jpg" width="150">
+
+- 올릴 파일: [reels/1231_jumps_en.mp4](reels/1231_jumps_en.mp4)
+- 표지: [1231_jumps_cover.jpg](reels/1231_jumps_cover.jpg)
+- 화면 문구 (이미 들어 있음): small dog. big jumps. / jumping into the new year
+- 캡션: [captions/1231.txt](captions/1231.txt)
+
+```text
+small dog. big jumps. 🐾
+six practice jumps, one real one. what are you jumping into next year?
+
+새해로 폴짝 뛰어넘어요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #dachshund #newyear
+```
+
+### 1/1 (금) 12:00 · 릴스 (영어)
+
+<img src="reels/0101_sheephat_cover.jpg" width="150">
+
+- 올릴 파일: [reels/0101_sheephat_en.mp4](reels/0101_sheephat_en.mp4)
+- 표지: [0101_sheephat_cover.jpg](reels/0101_sheephat_cover.jpg)
+- 화면 문구 (이미 들어 있음): new year, new hat / year of the sheep, apparently
+- 캡션: [captions/0101.txt](captions/0101.txt)
+
+```text
+new year, new hat 🐾
+year of the sheep, apparently. does it suit him?
+
+양의 해라서 양 모자를 썼어요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #pomeranian #newyear
+```
+
+### 1/2 (토) 20:00 · 릴스 (영어)
+
+<img src="reels/0102_fourcuts_cover.jpg" width="150">
+
+- 올릴 파일: [reels/0102_fourcuts_en.mp4](reels/0102_fourcuts_en.mp4)
+- 표지: [0102_fourcuts_cover.jpg](reels/0102_fourcuts_cover.jpg)
+- 화면 문구 (이미 들어 있음): he insisted on four cuts / which one is your lockscreen?
+- 캡션: [captions/0102.txt](captions/0102.txt)
+
+```text
+he insisted on four cuts 🐾
+1, 2, 3 or 4. which one is your lockscreen?
+
+네 컷을 꼭 찍어야 한대요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #poodle #photobooth
 ```

@@ -1,24 +1,24 @@
-# 오늘 올릴 것: 12/23 (수) 20:00 (한국 시간)
+# 오늘 올릴 것: 12/24 (목) 20:00 (한국 시간)
 
-릴스 (영어) · POV: a puppy lives in my monitor
+릴스 (영어) · Santa outsourced delivery / they get paid in treats
 
-<img src="reels/1223_pov_cover.jpg" width="240">
+<img src="reels/1224_santa_cover.jpg" width="240">
 
 ## 파일
 
-- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/1223_pov_en.mp4
-- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/1223_pov_cover.jpg
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/1224_santa_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/1224_santa_cover.jpg
 
 ## 캡션 (그대로 붙여 넣기)
 
 ```text
-pov: a puppy lives in my monitor 🐾
-I have not finished this report. would you get any work done?
+santa outsourced delivery to puppies 🐾
+what should we leave out for them tonight?
 
-보고서는 아직 못 끝냈어요.
+올해 산타는 얘네가 와요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #maltese #desksetup
+#desktoppet #puppy #christmas #santa
 ```
 
 ## 올리기 전 검토
