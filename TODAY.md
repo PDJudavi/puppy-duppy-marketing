@@ -1,4 +1,4 @@
-# 다음에 올릴 것 3개, 위에서부터 순서대로 (한국 시간)
+# 다음에 올릴 것 11개, 위에서부터 순서대로 (한국 시간)
 
 ## 1. 12/23 (수) 20:00 · 릴스 (영어)
 
@@ -60,6 +60,174 @@ what should we leave out for them tonight?
 3D로 만든 강아지예요. 모바일도 있어요!
 
 #desktoppet #puppy #christmas #santa
+```
+
+## 4. 12/25 (금) 12:00 · 카드뉴스 6장
+
+올해 산타는 얘네가 와요
+
+<img src="cardnews/01_santa/1.jpg" width="240">
+
+- 그림 1: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/cardnews/01_santa/1.jpg
+- 그림 2: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/cardnews/01_santa/2.jpg
+- 그림 3: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/cardnews/01_santa/3.jpg
+- 그림 4: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/cardnews/01_santa/4.jpg
+- 그림 5: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/cardnews/01_santa/5.jpg
+- 그림 6: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/cardnews/01_santa/6.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+뿔을 쓰고, 코를 달고, 옷과 부츠까지. 네 가지를 모으면 썰매가 열려요.
+오늘도 일하는 분이 있다면 이 산타를 보내 주세요. 누구에게 보내실래요?
+
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#퍼피두피 #크리스마스 #강아지 #바탕화면꾸미기
+```
+
+## 5. 12/25 (금) 20:00 · 릴스 (영어)
+
+I woke him up / got him dressed / for a blind date / ... / 5 seconds later / now they share a bed
+
+<img src="reels/date_en_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/date_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/date_en_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+I woke him up for a blind date 🐾
+five awkward seconds, then matching pajamas. who should I set up next?
+
+자는 애를 깨워서 소개팅에 데려갔어요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #maltese #shibainu
+```
+
+## 6. 12/26 (토) 12:00 · 릴스 (한국어)
+
+자는 애를 깨워서 / 옷 입혀서 / 소개팅에 데려갔는데 / 어색하다 / 5초 뒤 / 이제 같이 자요
+
+<img src="reels/date_ko_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/date_ko.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/date_ko_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+자는 애를 깨워서 소개팅에 데려갔습니다. 5초 어색하더니 커플 잠옷을 입었어요.
+첫 데이트에 뭐 입고 나가면 좋을까요?
+
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#퍼피두피 #소개팅 #말티즈 #시바견
+```
+
+## 7. 12/26 (토) 20:00 · 릴스 (영어)
+
+he has 167 outfits / and nothing to wear / he went with this.
+
+<img src="reels/closet_en_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/closet_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/closet_en_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+167 outfits and nothing to wear 🐾
+which number would you have picked, 1 to 8?
+
+옷이 많아도 입을 게 없대요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #bichonfrise #dogfashion
+```
+
+## 8. 12/27 (일) 12:00 · 릴스 (한국어)
+
+옷이 167벌 있는데 / 입을 게 없대요 / 결국 이거 하나
+
+<img src="reels/closet_ko_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/closet_ko.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/closet_ko_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+옷이 167벌인데 입을 게 없대요. 어디서 많이 본 모습입니다.
+1번부터 8번 중에 뭘 입힐까요?
+
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#퍼피두피 #강아지옷 #비숑 #강아지
+```
+
+## 9. 12/27 (일) 20:00 · 릴스 (영어)
+
+he insisted on four cuts / who is that / he blinked. / which one is your lockscreen?
+
+<img src="reels/fourcuts_en_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/fourcuts_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/fourcuts_en_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+he insisted on four cuts 🐾
+one stranger, one blink. which one is your lockscreen, 1 to 4?
+
+네 컷은 꼭 찍어야 한대요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #photobooth #shibainu
+```
+
+## 10. 12/28 (월) 12:00 · 릴스 (한국어)
+
+인생네컷은 찍어야 한대요 / 너 누구야 / 눈 감았다 / 몇 번째 컷을 배경화면으로?
+
+<img src="reels/fourcuts_ko_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/fourcuts_ko.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/fourcuts_ko_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+셋째 컷에 모르는 애가 들어왔고 넷째 컷은 눈을 감았습니다. 그래도 건졌어요.
+몇 번째 컷을 배경화면으로 하실래요?
+
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#퍼피두피 #네컷사진 #시바견 #강아지
+```
+
+## 11. 12/28 (월) 20:00 · 릴스 (영어)
+
+my cursor has a new best friend
+
+<img src="reels/day1_pomeranian_en_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/day1_pomeranian_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/day1_pomeranian_en_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+my cursor has a new best friend 🐾
+I can't click anything unsupervised now. which breed would follow yours?
+
+마우스를 졸졸 따라다녀요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #pomeranian
 ```
 
 ## 올리기 전 검토

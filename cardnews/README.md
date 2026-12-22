@@ -7,14 +7,14 @@
 | 순서 | 날짜 | 폴더 | 첫 장 |
 |---|---|---|---|
 | 1 | 12/25 (금) | [01_santa](01_santa) | <img src="01_santa/1.jpg" width="120"> |
-| 2 | 12/26 (토) | [02_grooming](02_grooming) | <img src="02_grooming/1.jpg" width="120"> |
-| 3 | 12/28 (월) | [03_training](03_training) | <img src="03_training/1.jpg" width="120"> |
-| 4 | 12/29 (화) | [04_faces](04_faces) | <img src="04_faces/1.jpg" width="120"> |
-| 5 | 12/30 (수) | [05_group_photo](05_group_photo) | <img src="05_group_photo/1.jpg" width="120"> |
-| 6 | 12/31 (목) | [06_closet](06_closet) | <img src="06_closet/1.jpg" width="120"> |
-| 7 | 1/5 (화) | [07_overtime](07_overtime) | <img src="07_overtime/1.jpg" width="120"> |
-| 8 | 1/7 (목) | [08_minigames](08_minigames) | <img src="08_minigames/1.jpg" width="120"> |
-| 9 | 1/8 (금) | [09_rocket](09_rocket) | <img src="09_rocket/1.jpg" width="120"> |
+| 2 | 12/30 (수) | [02_grooming](02_grooming) | <img src="02_grooming/1.jpg" width="120"> |
+| 3 | 12/31 (목) | [03_training](03_training) | <img src="03_training/1.jpg" width="120"> |
+| 4 | 1/4 (월) | [04_faces](04_faces) | <img src="04_faces/1.jpg" width="120"> |
+| 5 | 1/5 (화) | [05_group_photo](05_group_photo) | <img src="05_group_photo/1.jpg" width="120"> |
+| 6 | 1/6 (수) | [06_closet](06_closet) | <img src="06_closet/1.jpg" width="120"> |
+| 7 | 1/7 (목) | [07_overtime](07_overtime) | <img src="07_overtime/1.jpg" width="120"> |
+| 8 | 1/8 (금) | [08_minigames](08_minigames) | <img src="08_minigames/1.jpg" width="120"> |
+| 9 | 1/9 (토) | [09_rocket](09_rocket) | <img src="09_rocket/1.jpg" width="120"> |
 | 10 | 1/10 (일) | [10_buy_the_dip](10_buy_the_dip) | <img src="10_buy_the_dip/1.jpg" width="120"> |
 | 11 | 1/11 (월) | [11_everyone_but_me](11_everyone_but_me) | <img src="11_everyone_but_me/1.jpg" width="120"> |
 | 12 | 1/13 (수) | [12_no_shedding](12_no_shedding) | <img src="12_no_shedding/1.jpg" width="120"> |

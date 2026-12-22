@@ -38,32 +38,32 @@
 | 12/24 (목) | 12:00 | 릴스 (한국어) | [clone_ko](reels/clone_ko.mp4) | 우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요 |
 | 12/24 (목) | 20:00 | 릴스 (영어) | [santa_en](reels/santa_en.mp4) | Santa outsourced delivery / they get paid in treats |
 | 12/25 (금) | 12:00 | 카드뉴스 6장 | [01_santa](cardnews/01_santa) | 올해 산타는 얘네가 와요 |
-| 12/25 (금) | 20:00 | 릴스 (영어) | [day1_pomeranian_en](reels/day1_pomeranian_en.mp4) | my cursor has a new best friend |
-| 12/26 (토) | 12:00 | 카드뉴스 6장 | [02_grooming](cardnews/02_grooming) | 머리만 살려 주세요 |
-| 12/26 (토) | 20:00 | 릴스 (영어) | [typing_en](reels/typing_en.mp4) | he judges my typing speed / he saw the typo |
-| 12/27 (일) | 12:00 | 릴스 (한국어) | [outfits_ko](reels/outfits_ko.mp4) | 몇 번이 제일 귀여워요? |
-| 12/27 (일) | 20:00 | 릴스 (영어) | [day2_beagle_en](reels/day2_beagle_en.mp4) | don't move the window / he was sitting there |
-| 12/28 (월) | 12:00 | 카드뉴스 6장 | [03_training](cardnews/03_training) | "앉아!" 했는데 이래요 |
-| 12/28 (월) | 20:00 | 릴스 (영어) | [day3_corgi_en](reels/day3_corgi_en.mp4) | short legs, very busy / okay. done. |
-| 12/29 (화) | 12:00 | 카드뉴스 6장 | [04_faces](cardnews/04_faces) | 얼굴 |
-| 12/29 (화) | 20:00 | 릴스 (영어) | [overtime_en](reels/overtime_en.mp4) | send this to your overtime buddy / he says go home |
-| 12/30 (수) | 12:00 | 카드뉴스 6장 | [05_group_photo](cardnews/05_group_photo) | 강아지 단체 사진 |
-| 12/30 (수) | 20:00 | 릴스 (영어) | [closet_en](reels/closet_en.mp4) | he has 167 outfits / and nothing to wear / he went with this. |
-| 12/31 (목) | 12:00 | 카드뉴스 6장 | [06_closet](cardnews/06_closet) | 옷장에 옷이 167가지 있어요 |
+| 12/25 (금) | 20:00 | 릴스 (영어) | [date_en](reels/date_en.mp4) | I woke him up / got him dressed / for a blind date / ... / 5 seconds later / now they share a bed |
+| 12/26 (토) | 12:00 | 릴스 (한국어) | [date_ko](reels/date_ko.mp4) | 자는 애를 깨워서 / 옷 입혀서 / 소개팅에 데려갔는데 / 어색하다 / 5초 뒤 / 이제 같이 자요 |
+| 12/26 (토) | 20:00 | 릴스 (영어) | [closet_en](reels/closet_en.mp4) | he has 167 outfits / and nothing to wear / he went with this. |
+| 12/27 (일) | 12:00 | 릴스 (한국어) | [closet_ko](reels/closet_ko.mp4) | 옷이 167벌 있는데 / 입을 게 없대요 / 결국 이거 하나 |
+| 12/27 (일) | 20:00 | 릴스 (영어) | [fourcuts_en](reels/fourcuts_en.mp4) | he insisted on four cuts / who is that / he blinked. / which one is your lockscreen? |
+| 12/28 (월) | 12:00 | 릴스 (한국어) | [fourcuts_ko](reels/fourcuts_ko.mp4) | 인생네컷은 찍어야 한대요 / 너 누구야 / 눈 감았다 / 몇 번째 컷을 배경화면으로? |
+| 12/28 (월) | 20:00 | 릴스 (영어) | [day1_pomeranian_en](reels/day1_pomeranian_en.mp4) | my cursor has a new best friend |
+| 12/29 (화) | 12:00 | 릴스 (한국어) | [outfits_ko](reels/outfits_ko.mp4) | 몇 번이 제일 귀여워요? |
+| 12/29 (화) | 20:00 | 릴스 (영어) | [typing_en](reels/typing_en.mp4) | he judges my typing speed / he saw the typo |
+| 12/30 (수) | 12:00 | 카드뉴스 6장 | [02_grooming](cardnews/02_grooming) | 머리만 살려 주세요 |
+| 12/30 (수) | 20:00 | 릴스 (영어) | [day2_beagle_en](reels/day2_beagle_en.mp4) | don't move the window / he was sitting there |
+| 12/31 (목) | 12:00 | 카드뉴스 6장 | [03_training](cardnews/03_training) | "앉아!" 했는데 이래요 |
 | 12/31 (목) | 20:00 | 릴스 (영어) | [jumps_en](reels/jumps_en.mp4) | he has to jump over 2026 / so he trained. / hello, 2027. |
 | 1/1 (금) | 12:00 | 릴스 (한국어) | [jumps_ko](reels/jumps_ko.mp4) | 2026년을 넘어야 하는데 / 그래서 훈련했다 / 안녕, 2027 |
 | 1/1 (금) | 20:00 | 릴스 (영어) | [sheephat_en](reels/sheephat_en.mp4) | year of the sheep. he took it seriously. / one sheep, two sheep... / works every time |
-| 1/2 (토) | 12:00 | 릴스 (한국어) | [someone_ko](reels/someone_ko.mp4) | 내 모니터에 누가 산다 |
-| 1/2 (토) | 20:00 | 릴스 (영어) | [fourcuts_en](reels/fourcuts_en.mp4) | he insisted on four cuts / who is that / he blinked. / which one is your lockscreen? |
-| 1/3 (일) | 12:00 | 릴스 (한국어) | [fourcuts_ko](reels/fourcuts_ko.mp4) | 인생네컷은 찍어야 한대요 / 너 누구야 / 눈 감았다 / 몇 번째 컷을 배경화면으로? |
-| 1/3 (일) | 20:00 | 릴스 (영어) | [date_en](reels/date_en.mp4) | I woke him up / got him dressed / for a blind date / ... / 5 seconds later / now they share a bed |
-| 1/4 (월) | 12:00 | 릴스 (한국어) | [sheephat_ko](reels/sheephat_ko.mp4) | 양의 해라서 양이 됐어요 / 양 한 마리, 양 두 마리 / 다섯까지 못 셌어요 |
-| 1/4 (월) | 20:00 | 릴스 (영어) | [meeting_en](reels/meeting_en.mp4) | POV: your coworker is 10 cm tall / he has a question |
-| 1/5 (화) | 12:00 | 카드뉴스 6장 | [07_overtime](cardnews/07_overtime) | 야근 |
-| 1/5 (화) | 20:00 | 릴스 (영어) | [day4_maltese_en](reels/day4_maltese_en.mp4) | he wants a 30-second break / he takes it very seriously |
-| 1/6 (수) | 12:00 | 릴스 (한국어) | [date_ko](reels/date_ko.mp4) | 자는 애를 깨워서 / 옷 입혀서 / 소개팅에 데려갔는데 / 어색하다 / 5초 뒤 / 이제 같이 자요 |
-| 1/6 (수) | 20:00 | 릴스 (영어) | [day5_shiba_en](reels/day5_shiba_en.mp4) | I said "sit" / not that / also not that / oh, now he sits |
-| 1/7 (목) | 12:00 | 카드뉴스 6장 | [08_minigames](cardnews/08_minigames) | 쉬는 시간엔 미니게임 10가지 |
+| 1/2 (토) | 12:00 | 릴스 (한국어) | [sheephat_ko](reels/sheephat_ko.mp4) | 양의 해라서 양이 됐어요 / 양 한 마리, 양 두 마리 / 다섯까지 못 셌어요 |
+| 1/2 (토) | 20:00 | 릴스 (영어) | [day3_corgi_en](reels/day3_corgi_en.mp4) | short legs, very busy / okay. done. |
+| 1/3 (일) | 12:00 | 릴스 (한국어) | [someone_ko](reels/someone_ko.mp4) | 내 모니터에 누가 산다 |
+| 1/3 (일) | 20:00 | 릴스 (영어) | [day4_maltese_en](reels/day4_maltese_en.mp4) | he wants a 30-second break / he takes it very seriously |
+| 1/4 (월) | 12:00 | 카드뉴스 6장 | [04_faces](cardnews/04_faces) | 얼굴 |
+| 1/4 (월) | 20:00 | 릴스 (영어) | [overtime_en](reels/overtime_en.mp4) | send this to your overtime buddy / he says go home |
+| 1/5 (화) | 12:00 | 카드뉴스 6장 | [05_group_photo](cardnews/05_group_photo) | 강아지 단체 사진 |
+| 1/5 (화) | 20:00 | 릴스 (영어) | [day5_shiba_en](reels/day5_shiba_en.mp4) | I said "sit" / not that / also not that / oh, now he sits |
+| 1/6 (수) | 12:00 | 카드뉴스 6장 | [06_closet](cardnews/06_closet) | 옷장에 옷이 167가지 있어요 |
+| 1/6 (수) | 20:00 | 릴스 (영어) | [meeting_en](reels/meeting_en.mp4) | POV: your coworker is 10 cm tall / he has a question |
+| 1/7 (목) | 12:00 | 카드뉴스 6장 | [07_overtime](cardnews/07_overtime) | 야근 |
 | 1/7 (목) | 20:00 | 릴스 (영어) | [vote_en](reels/vote_en.mp4) | which one moves in next? (1 husky, 2 poodle, 3 samoyed, 4 dachshund) |
 
 ## 날짜별 파일과 캡션
@@ -143,193 +143,49 @@ what should we leave out for them tonight?
 
 ### 12/25 (금) 20:00 · 릴스 (영어)
 
-<img src="reels/day1_pomeranian_en_cover.jpg" width="150">
+<img src="reels/date_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/day1_pomeranian_en.mp4](reels/day1_pomeranian_en.mp4)
-- 표지: [day1_pomeranian_en_cover.jpg](reels/day1_pomeranian_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): my cursor has a new best friend
+- 올릴 파일: [reels/date_en.mp4](reels/date_en.mp4)
+- 표지: [date_en_cover.jpg](reels/date_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): I woke him up / got him dressed / for a blind date / ... / 5 seconds later / now they share a bed
 - 캡션: [captions/1225_2000.txt](captions/1225_2000.txt)
 
 ```text
-my cursor has a new best friend 🐾
-I can't click anything unsupervised now. which breed would follow yours?
+I woke him up for a blind date 🐾
+five awkward seconds, then matching pajamas. who should I set up next?
 
-마우스를 졸졸 따라다녀요.
+자는 애를 깨워서 소개팅에 데려갔어요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #pomeranian
+#desktoppet #puppy #maltese #shibainu
 ```
 
-### 12/26 (토) 12:00 · 카드뉴스 6장
+### 12/26 (토) 12:00 · 릴스 (한국어)
 
-<img src="cardnews/02_grooming/1.jpg" width="150">
+<img src="reels/date_ko_cover.jpg" width="150">
 
-- 올릴 파일: [cardnews/02_grooming](cardnews/02_grooming) 의 1.jpg부터 6.jpg까지 순서대로
-- 화면 문구 (이미 들어 있음): 머리만 살려 주세요
+- 올릴 파일: [reels/date_ko.mp4](reels/date_ko.mp4)
+- 표지: [date_ko_cover.jpg](reels/date_ko_cover.jpg)
+- 화면 문구 (이미 들어 있음): 자는 애를 깨워서 / 옷 입혀서 / 소개팅에 데려갔는데 / 어색하다 / 5초 뒤 / 이제 같이 자요
 - 캡션: [captions/1226_1200.txt](captions/1226_1200.txt)
 
 ```text
-머리만 살려 달라고 했어요. 부위마다 털 길이를 바꿀 수 있고 털색도 골라요.
-어떤 컷이 제일 어울리나요?
+자는 애를 깨워서 소개팅에 데려갔습니다. 5초 어색하더니 커플 잠옷을 입었어요.
+첫 데이트에 뭐 입고 나가면 좋을까요?
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #강아지미용 #푸들 #강아지
+#퍼피두피 #소개팅 #말티즈 #시바견
 ```
 
 ### 12/26 (토) 20:00 · 릴스 (영어)
-
-<img src="reels/typing_en_cover.jpg" width="150">
-
-- 올릴 파일: [reels/typing_en.mp4](reels/typing_en.mp4)
-- 표지: [typing_en_cover.jpg](reels/typing_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): he judges my typing speed / he saw the typo
-- 캡션: [captions/1226_2000.txt](captions/1226_2000.txt)
-
-```text
-he judges my typing speed 🐾
-11 wpm and two typos. how fast do you type?
-
-오타도 다 보고 있어요.
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#desktoppet #puppy #schnauzer #worklife
-```
-
-### 12/27 (일) 12:00 · 릴스 (한국어)
-
-<img src="reels/outfits_ko_cover.jpg" width="150">
-
-- 올릴 파일: [reels/outfits_ko.mp4](reels/outfits_ko.mp4)
-- 표지: [outfits_ko_cover.jpg](reels/outfits_ko_cover.jpg)
-- 화면 문구 (이미 들어 있음): 몇 번이 제일 귀여워요?
-- 캡션: [captions/1227_1200.txt](captions/1227_1200.txt)
-
-```text
-1번부터 20번까지 입혀 봤어요.
-제일 귀여운 번호를 댓글로 알려 주세요.
-
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#퍼피두피 #시바견 #강아지옷 #강아지
-```
-
-### 12/27 (일) 20:00 · 릴스 (영어)
-
-<img src="reels/day2_beagle_en_cover.jpg" width="150">
-
-- 올릴 파일: [reels/day2_beagle_en.mp4](reels/day2_beagle_en.mp4)
-- 표지: [day2_beagle_en_cover.jpg](reels/day2_beagle_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): don't move the window / he was sitting there
-- 캡션: [captions/1227_2000.txt](captions/1227_2000.txt)
-
-```text
-day 2: beagle edition 🐾
-I moved one window. now he won't look at me. how do I apologize?
-
-앉아 있던 창을 옮겼더니 떨어졌어요.
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#desktoppet #puppy #beagle
-```
-
-### 12/28 (월) 12:00 · 카드뉴스 6장
-
-<img src="cardnews/03_training/1.jpg" width="150">
-
-- 올릴 파일: [cardnews/03_training](cardnews/03_training) 의 1.jpg부터 6.jpg까지 순서대로
-- 화면 문구 (이미 들어 있음): "앉아!" 했는데 이래요
-- 캡션: [captions/1228_1200.txt](captions/1228_1200.txt)
-
-```text
-앉으라고 했는데 놀자고 합니다. 맞게 했을 때 바로 칭찬하면 빨리 배워요.
-제일 먼저 가르치고 싶은 재주는요?
-
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#퍼피두피 #강아지훈련 #허스키 #강아지
-```
-
-### 12/28 (월) 20:00 · 릴스 (영어)
-
-<img src="reels/day3_corgi_en_cover.jpg" width="150">
-
-- 올릴 파일: [reels/day3_corgi_en.mp4](reels/day3_corgi_en.mp4)
-- 표지: [day3_corgi_en_cover.jpg](reels/day3_corgi_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): short legs, very busy / okay. done.
-- 캡션: [captions/1228_2000.txt](captions/1228_2000.txt)
-
-```text
-day 3: corgi edition 🐾
-he had one lap to run and ran three. where do you think he was going?
-
-다리는 짧고 마음은 급해요.
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#desktoppet #puppy #corgi
-```
-
-### 12/29 (화) 12:00 · 카드뉴스 6장
-
-<img src="cardnews/04_faces/1.jpg" width="150">
-
-- 올릴 파일: [cardnews/04_faces](cardnews/04_faces) 의 1.jpg부터 6.jpg까지 순서대로
-- 화면 문구 (이미 들어 있음): 얼굴
-- 캡션: [captions/1229_1200.txt](captions/1229_1200.txt)
-
-```text
-이 얼굴이 하루 종일 화면 구석에서 저를 봅니다.
-몇 번째 얼굴에 제일 약하세요?
-
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#퍼피두피 #강아지 #강아지얼굴 #바탕화면꾸미기
-```
-
-### 12/29 (화) 20:00 · 릴스 (영어)
-
-<img src="reels/overtime_en_cover.jpg" width="150">
-
-- 올릴 파일: [reels/overtime_en.mp4](reels/overtime_en.mp4)
-- 표지: [overtime_en_cover.jpg](reels/overtime_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): send this to your overtime buddy / he says go home
-- 캡션: [captions/1229_2000.txt](captions/1229_2000.txt)
-
-```text
-send this to your overtime buddy 🐾
-he woke up just to tell you to go home. who needs to hear it?
-
-이제 집에 가래요.
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#desktoppet #puppy #goldenretriever #worklife
-```
-
-### 12/30 (수) 12:00 · 카드뉴스 6장
-
-<img src="cardnews/05_group_photo/1.jpg" width="150">
-
-- 올릴 파일: [cardnews/05_group_photo](cardnews/05_group_photo) 의 1.jpg부터 6.jpg까지 순서대로
-- 화면 문구 (이미 들어 있음): 강아지 단체 사진
-- 캡션: [captions/1230_1200.txt](captions/1230_1200.txt)
-
-```text
-단체 사진입니다. 한 번에 다 카메라를 본 건 처음이에요.
-우리 집 아이와 제일 닮은 친구는 누구인가요?
-
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#퍼피두피 #강아지 #견종 #바탕화면꾸미기
-```
-
-### 12/30 (수) 20:00 · 릴스 (영어)
 
 <img src="reels/closet_en_cover.jpg" width="150">
 
 - 올릴 파일: [reels/closet_en.mp4](reels/closet_en.mp4)
 - 표지: [closet_en_cover.jpg](reels/closet_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): he has 167 outfits / and nothing to wear / he went with this.
-- 캡션: [captions/1230_2000.txt](captions/1230_2000.txt)
+- 캡션: [captions/1226_2000.txt](captions/1226_2000.txt)
 
 ```text
 167 outfits and nothing to wear 🐾
@@ -341,21 +197,168 @@ which number would you have picked, 1 to 8?
 #desktoppet #puppy #bichonfrise #dogfashion
 ```
 
-### 12/31 (목) 12:00 · 카드뉴스 6장
+### 12/27 (일) 12:00 · 릴스 (한국어)
 
-<img src="cardnews/06_closet/1.jpg" width="150">
+<img src="reels/closet_ko_cover.jpg" width="150">
 
-- 올릴 파일: [cardnews/06_closet](cardnews/06_closet) 의 1.jpg부터 6.jpg까지 순서대로
-- 화면 문구 (이미 들어 있음): 옷장에 옷이 167가지 있어요
-- 캡션: [captions/1231_1200.txt](captions/1231_1200.txt)
+- 올릴 파일: [reels/closet_ko.mp4](reels/closet_ko.mp4)
+- 표지: [closet_ko_cover.jpg](reels/closet_ko_cover.jpg)
+- 화면 문구 (이미 들어 있음): 옷이 167벌 있는데 / 입을 게 없대요 / 결국 이거 하나
+- 캡션: [captions/1227_1200.txt](captions/1227_1200.txt)
 
 ```text
-월요일 출근룩부터 정체를 숨기는 옷까지 있어요.
-마지막 장에서 첫 옷을 골라 주세요. 몇 번째 강아지가 제일 잘 입었나요?
+옷이 167벌인데 입을 게 없대요. 어디서 많이 본 모습입니다.
+1번부터 8번 중에 뭘 입힐까요?
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #강아지옷 #강아지 #바탕화면꾸미기
+#퍼피두피 #강아지옷 #비숑 #강아지
+```
+
+### 12/27 (일) 20:00 · 릴스 (영어)
+
+<img src="reels/fourcuts_en_cover.jpg" width="150">
+
+- 올릴 파일: [reels/fourcuts_en.mp4](reels/fourcuts_en.mp4)
+- 표지: [fourcuts_en_cover.jpg](reels/fourcuts_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): he insisted on four cuts / who is that / he blinked. / which one is your lockscreen?
+- 캡션: [captions/1227_2000.txt](captions/1227_2000.txt)
+
+```text
+he insisted on four cuts 🐾
+one stranger, one blink. which one is your lockscreen, 1 to 4?
+
+네 컷은 꼭 찍어야 한대요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #photobooth #shibainu
+```
+
+### 12/28 (월) 12:00 · 릴스 (한국어)
+
+<img src="reels/fourcuts_ko_cover.jpg" width="150">
+
+- 올릴 파일: [reels/fourcuts_ko.mp4](reels/fourcuts_ko.mp4)
+- 표지: [fourcuts_ko_cover.jpg](reels/fourcuts_ko_cover.jpg)
+- 화면 문구 (이미 들어 있음): 인생네컷은 찍어야 한대요 / 너 누구야 / 눈 감았다 / 몇 번째 컷을 배경화면으로?
+- 캡션: [captions/1228_1200.txt](captions/1228_1200.txt)
+
+```text
+셋째 컷에 모르는 애가 들어왔고 넷째 컷은 눈을 감았습니다. 그래도 건졌어요.
+몇 번째 컷을 배경화면으로 하실래요?
+
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#퍼피두피 #네컷사진 #시바견 #강아지
+```
+
+### 12/28 (월) 20:00 · 릴스 (영어)
+
+<img src="reels/day1_pomeranian_en_cover.jpg" width="150">
+
+- 올릴 파일: [reels/day1_pomeranian_en.mp4](reels/day1_pomeranian_en.mp4)
+- 표지: [day1_pomeranian_en_cover.jpg](reels/day1_pomeranian_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): my cursor has a new best friend
+- 캡션: [captions/1228_2000.txt](captions/1228_2000.txt)
+
+```text
+my cursor has a new best friend 🐾
+I can't click anything unsupervised now. which breed would follow yours?
+
+마우스를 졸졸 따라다녀요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #pomeranian
+```
+
+### 12/29 (화) 12:00 · 릴스 (한국어)
+
+<img src="reels/outfits_ko_cover.jpg" width="150">
+
+- 올릴 파일: [reels/outfits_ko.mp4](reels/outfits_ko.mp4)
+- 표지: [outfits_ko_cover.jpg](reels/outfits_ko_cover.jpg)
+- 화면 문구 (이미 들어 있음): 몇 번이 제일 귀여워요?
+- 캡션: [captions/1229_1200.txt](captions/1229_1200.txt)
+
+```text
+1번부터 20번까지 입혀 봤어요.
+제일 귀여운 번호를 댓글로 알려 주세요.
+
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#퍼피두피 #시바견 #강아지옷 #강아지
+```
+
+### 12/29 (화) 20:00 · 릴스 (영어)
+
+<img src="reels/typing_en_cover.jpg" width="150">
+
+- 올릴 파일: [reels/typing_en.mp4](reels/typing_en.mp4)
+- 표지: [typing_en_cover.jpg](reels/typing_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): he judges my typing speed / he saw the typo
+- 캡션: [captions/1229_2000.txt](captions/1229_2000.txt)
+
+```text
+he judges my typing speed 🐾
+11 wpm and two typos. how fast do you type?
+
+오타도 다 보고 있어요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #schnauzer #worklife
+```
+
+### 12/30 (수) 12:00 · 카드뉴스 6장
+
+<img src="cardnews/02_grooming/1.jpg" width="150">
+
+- 올릴 파일: [cardnews/02_grooming](cardnews/02_grooming) 의 1.jpg부터 6.jpg까지 순서대로
+- 화면 문구 (이미 들어 있음): 머리만 살려 주세요
+- 캡션: [captions/1230_1200.txt](captions/1230_1200.txt)
+
+```text
+머리만 살려 달라고 했어요. 부위마다 털 길이를 바꿀 수 있고 털색도 골라요.
+어떤 컷이 제일 어울리나요?
+
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#퍼피두피 #강아지미용 #푸들 #강아지
+```
+
+### 12/30 (수) 20:00 · 릴스 (영어)
+
+<img src="reels/day2_beagle_en_cover.jpg" width="150">
+
+- 올릴 파일: [reels/day2_beagle_en.mp4](reels/day2_beagle_en.mp4)
+- 표지: [day2_beagle_en_cover.jpg](reels/day2_beagle_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): don't move the window / he was sitting there
+- 캡션: [captions/1230_2000.txt](captions/1230_2000.txt)
+
+```text
+day 2: beagle edition 🐾
+I moved one window. now he won't look at me. how do I apologize?
+
+앉아 있던 창을 옮겼더니 떨어졌어요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #beagle
+```
+
+### 12/31 (목) 12:00 · 카드뉴스 6장
+
+<img src="cardnews/03_training/1.jpg" width="150">
+
+- 올릴 파일: [cardnews/03_training](cardnews/03_training) 의 1.jpg부터 6.jpg까지 순서대로
+- 화면 문구 (이미 들어 있음): "앉아!" 했는데 이래요
+- 캡션: [captions/1231_1200.txt](captions/1231_1200.txt)
+
+```text
+앉으라고 했는데 놀자고 합니다. 맞게 했을 때 바로 칭찬하면 빨리 배워요.
+제일 먼저 가르치고 싶은 재주는요?
+
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#퍼피두피 #강아지훈련 #허스키 #강아지
 ```
 
 ### 12/31 (목) 20:00 · 릴스 (영어)
@@ -416,86 +419,12 @@ how many can you count before you fall asleep?
 
 ### 1/2 (토) 12:00 · 릴스 (한국어)
 
-<img src="reels/someone_ko_cover.jpg" width="150">
-
-- 올릴 파일: [reels/someone_ko.mp4](reels/someone_ko.mp4)
-- 표지: [someone_ko_cover.jpg](reels/someone_ko_cover.jpg)
-- 화면 문구 (이미 들어 있음): 내 모니터에 누가 산다
-- 캡션: [captions/0102_1200.txt](captions/0102_1200.txt)
-
-```text
-보고서 쓰는데 자꾸 쳐다봐서 결국 놀아 줬습니다.
-여러분이라면 어떤 견종을 데려오실래요?
-
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#퍼피두피 #바탕화면꾸미기 #데스크테리어 #강아지
-```
-
-### 1/2 (토) 20:00 · 릴스 (영어)
-
-<img src="reels/fourcuts_en_cover.jpg" width="150">
-
-- 올릴 파일: [reels/fourcuts_en.mp4](reels/fourcuts_en.mp4)
-- 표지: [fourcuts_en_cover.jpg](reels/fourcuts_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): he insisted on four cuts / who is that / he blinked. / which one is your lockscreen?
-- 캡션: [captions/0102_2000.txt](captions/0102_2000.txt)
-
-```text
-he insisted on four cuts 🐾
-one stranger, one blink. which one is your lockscreen, 1 to 4?
-
-네 컷은 꼭 찍어야 한대요.
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#desktoppet #puppy #photobooth #shibainu
-```
-
-### 1/3 (일) 12:00 · 릴스 (한국어)
-
-<img src="reels/fourcuts_ko_cover.jpg" width="150">
-
-- 올릴 파일: [reels/fourcuts_ko.mp4](reels/fourcuts_ko.mp4)
-- 표지: [fourcuts_ko_cover.jpg](reels/fourcuts_ko_cover.jpg)
-- 화면 문구 (이미 들어 있음): 인생네컷은 찍어야 한대요 / 너 누구야 / 눈 감았다 / 몇 번째 컷을 배경화면으로?
-- 캡션: [captions/0103_1200.txt](captions/0103_1200.txt)
-
-```text
-셋째 컷에 모르는 애가 들어왔고 넷째 컷은 눈을 감았습니다. 그래도 건졌어요.
-몇 번째 컷을 배경화면으로 하실래요?
-
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#퍼피두피 #네컷사진 #시바견 #강아지
-```
-
-### 1/3 (일) 20:00 · 릴스 (영어)
-
-<img src="reels/date_en_cover.jpg" width="150">
-
-- 올릴 파일: [reels/date_en.mp4](reels/date_en.mp4)
-- 표지: [date_en_cover.jpg](reels/date_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): I woke him up / got him dressed / for a blind date / ... / 5 seconds later / now they share a bed
-- 캡션: [captions/0103_2000.txt](captions/0103_2000.txt)
-
-```text
-I woke him up for a blind date 🐾
-five awkward seconds, then matching pajamas. who should I set up next?
-
-자는 애를 깨워서 소개팅에 데려갔어요.
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#desktoppet #puppy #maltese #shibainu
-```
-
-### 1/4 (월) 12:00 · 릴스 (한국어)
-
 <img src="reels/sheephat_ko_cover.jpg" width="150">
 
 - 올릴 파일: [reels/sheephat_ko.mp4](reels/sheephat_ko.mp4)
 - 표지: [sheephat_ko_cover.jpg](reels/sheephat_ko_cover.jpg)
 - 화면 문구 (이미 들어 있음): 양의 해라서 양이 됐어요 / 양 한 마리, 양 두 마리 / 다섯까지 못 셌어요
-- 캡션: [captions/0104_1200.txt](captions/0104_1200.txt)
+- 캡션: [captions/0102_1200.txt](captions/0102_1200.txt)
 
 ```text
 양을 세다가 양이 먼저 잠들었습니다.
@@ -506,50 +435,51 @@ five awkward seconds, then matching pajamas. who should I set up next?
 #퍼피두피 #양의해 #포메라니안 #강아지
 ```
 
-### 1/4 (월) 20:00 · 릴스 (영어)
+### 1/2 (토) 20:00 · 릴스 (영어)
 
-<img src="reels/meeting_en_cover.jpg" width="150">
+<img src="reels/day3_corgi_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/meeting_en.mp4](reels/meeting_en.mp4)
-- 표지: [meeting_en_cover.jpg](reels/meeting_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): POV: your coworker is 10 cm tall / he has a question
-- 캡션: [captions/0104_2000.txt](captions/0104_2000.txt)
-
-```text
-pov: your coworker is 10 cm tall 🐾
-he raised his hand. what's he asking?
-
-회의 중에 손을 들었어요.
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#desktoppet #puppy #frenchbulldog #worklife
-```
-
-### 1/5 (화) 12:00 · 카드뉴스 6장
-
-<img src="cardnews/07_overtime/1.jpg" width="150">
-
-- 올릴 파일: [cardnews/07_overtime](cardnews/07_overtime) 의 1.jpg부터 6.jpg까지 순서대로
-- 화면 문구 (이미 들어 있음): 야근
-- 캡션: [captions/0105_1200.txt](captions/0105_1200.txt)
+- 올릴 파일: [reels/day3_corgi_en.mp4](reels/day3_corgi_en.mp4)
+- 표지: [day3_corgi_en_cover.jpg](reels/day3_corgi_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): short legs, very busy / okay. done.
+- 캡션: [captions/0102_2000.txt](captions/0102_2000.txt)
 
 ```text
-야근하는 친구에게 보내 주세요. 옆에서 자는 애라도 있으면 좀 낫습니다.
-오늘 몇 시에 퇴근하세요?
+day 3: corgi edition 🐾
+he had one lap to run and ran three. where do you think he was going?
+
+다리는 짧고 마음은 급해요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #corgi
+```
+
+### 1/3 (일) 12:00 · 릴스 (한국어)
+
+<img src="reels/someone_ko_cover.jpg" width="150">
+
+- 올릴 파일: [reels/someone_ko.mp4](reels/someone_ko.mp4)
+- 표지: [someone_ko_cover.jpg](reels/someone_ko_cover.jpg)
+- 화면 문구 (이미 들어 있음): 내 모니터에 누가 산다
+- 캡션: [captions/0103_1200.txt](captions/0103_1200.txt)
+
+```text
+보고서 쓰는데 자꾸 쳐다봐서 결국 놀아 줬습니다.
+여러분이라면 어떤 견종을 데려오실래요?
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #야근 #직장인공감 #골든리트리버
+#퍼피두피 #바탕화면꾸미기 #데스크테리어 #강아지
 ```
 
-### 1/5 (화) 20:00 · 릴스 (영어)
+### 1/3 (일) 20:00 · 릴스 (영어)
 
 <img src="reels/day4_maltese_en_cover.jpg" width="150">
 
 - 올릴 파일: [reels/day4_maltese_en.mp4](reels/day4_maltese_en.mp4)
 - 표지: [day4_maltese_en_cover.jpg](reels/day4_maltese_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): he wants a 30-second break / he takes it very seriously
-- 캡션: [captions/0105_2000.txt](captions/0105_2000.txt)
+- 캡션: [captions/0103_2000.txt](captions/0103_2000.txt)
 
 ```text
 day 4: maltese edition 🐾
@@ -561,32 +491,67 @@ he asked for a 30-second break and came back with a trophy face. which game woul
 #desktoppet #puppy #maltese #cozygames
 ```
 
-### 1/6 (수) 12:00 · 릴스 (한국어)
+### 1/4 (월) 12:00 · 카드뉴스 6장
 
-<img src="reels/date_ko_cover.jpg" width="150">
+<img src="cardnews/04_faces/1.jpg" width="150">
 
-- 올릴 파일: [reels/date_ko.mp4](reels/date_ko.mp4)
-- 표지: [date_ko_cover.jpg](reels/date_ko_cover.jpg)
-- 화면 문구 (이미 들어 있음): 자는 애를 깨워서 / 옷 입혀서 / 소개팅에 데려갔는데 / 어색하다 / 5초 뒤 / 이제 같이 자요
-- 캡션: [captions/0106_1200.txt](captions/0106_1200.txt)
+- 올릴 파일: [cardnews/04_faces](cardnews/04_faces) 의 1.jpg부터 6.jpg까지 순서대로
+- 화면 문구 (이미 들어 있음): 얼굴
+- 캡션: [captions/0104_1200.txt](captions/0104_1200.txt)
 
 ```text
-자는 애를 깨워서 소개팅에 데려갔습니다. 5초 어색하더니 커플 잠옷을 입었어요.
-첫 데이트에 뭐 입고 나가면 좋을까요?
+이 얼굴이 하루 종일 화면 구석에서 저를 봅니다.
+몇 번째 얼굴에 제일 약하세요?
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #소개팅 #말티즈 #시바견
+#퍼피두피 #강아지 #강아지얼굴 #바탕화면꾸미기
 ```
 
-### 1/6 (수) 20:00 · 릴스 (영어)
+### 1/4 (월) 20:00 · 릴스 (영어)
+
+<img src="reels/overtime_en_cover.jpg" width="150">
+
+- 올릴 파일: [reels/overtime_en.mp4](reels/overtime_en.mp4)
+- 표지: [overtime_en_cover.jpg](reels/overtime_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): send this to your overtime buddy / he says go home
+- 캡션: [captions/0104_2000.txt](captions/0104_2000.txt)
+
+```text
+send this to your overtime buddy 🐾
+he woke up just to tell you to go home. who needs to hear it?
+
+이제 집에 가래요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #goldenretriever #worklife
+```
+
+### 1/5 (화) 12:00 · 카드뉴스 6장
+
+<img src="cardnews/05_group_photo/1.jpg" width="150">
+
+- 올릴 파일: [cardnews/05_group_photo](cardnews/05_group_photo) 의 1.jpg부터 6.jpg까지 순서대로
+- 화면 문구 (이미 들어 있음): 강아지 단체 사진
+- 캡션: [captions/0105_1200.txt](captions/0105_1200.txt)
+
+```text
+단체 사진입니다. 한 번에 다 카메라를 본 건 처음이에요.
+우리 집 아이와 제일 닮은 친구는 누구인가요?
+
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#퍼피두피 #강아지 #견종 #바탕화면꾸미기
+```
+
+### 1/5 (화) 20:00 · 릴스 (영어)
 
 <img src="reels/day5_shiba_en_cover.jpg" width="150">
 
 - 올릴 파일: [reels/day5_shiba_en.mp4](reels/day5_shiba_en.mp4)
 - 표지: [day5_shiba_en_cover.jpg](reels/day5_shiba_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): I said "sit" / not that / also not that / oh, now he sits
-- 캡션: [captions/0106_2000.txt](captions/0106_2000.txt)
+- 캡션: [captions/0105_2000.txt](captions/0105_2000.txt)
 
 ```text
 day 5: shiba edition 🐾
@@ -598,21 +563,57 @@ he understood the whole time. what does your dog pretend not to hear?
 #desktoppet #puppy #shibainu
 ```
 
-### 1/7 (목) 12:00 · 카드뉴스 6장
+### 1/6 (수) 12:00 · 카드뉴스 6장
 
-<img src="cardnews/08_minigames/1.jpg" width="150">
+<img src="cardnews/06_closet/1.jpg" width="150">
 
-- 올릴 파일: [cardnews/08_minigames](cardnews/08_minigames) 의 1.jpg부터 6.jpg까지 순서대로
-- 화면 문구 (이미 들어 있음): 쉬는 시간엔 미니게임 10가지
-- 캡션: [captions/0107_1200.txt](captions/0107_1200.txt)
+- 올릴 파일: [cardnews/06_closet](cardnews/06_closet) 의 1.jpg부터 6.jpg까지 순서대로
+- 화면 문구 (이미 들어 있음): 옷장에 옷이 167가지 있어요
+- 캡션: [captions/0106_1200.txt](captions/0106_1200.txt)
 
 ```text
-강아지랑 놀이공원에 왔어요. 한 판은 30초라 회의 시작 전에 딱 한 판만 하면 됩니다.
-어떤 게임부터 해 보고 싶으세요?
+월요일 출근룩부터 정체를 숨기는 옷까지 있어요.
+마지막 장에서 첫 옷을 골라 주세요. 몇 번째 강아지가 제일 잘 입었나요?
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #미니게임 #강아지게임 #말티즈
+#퍼피두피 #강아지옷 #강아지 #바탕화면꾸미기
+```
+
+### 1/6 (수) 20:00 · 릴스 (영어)
+
+<img src="reels/meeting_en_cover.jpg" width="150">
+
+- 올릴 파일: [reels/meeting_en.mp4](reels/meeting_en.mp4)
+- 표지: [meeting_en_cover.jpg](reels/meeting_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): POV: your coworker is 10 cm tall / he has a question
+- 캡션: [captions/0106_2000.txt](captions/0106_2000.txt)
+
+```text
+pov: your coworker is 10 cm tall 🐾
+he raised his hand. what's he asking?
+
+회의 중에 손을 들었어요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #frenchbulldog #worklife
+```
+
+### 1/7 (목) 12:00 · 카드뉴스 6장
+
+<img src="cardnews/07_overtime/1.jpg" width="150">
+
+- 올릴 파일: [cardnews/07_overtime](cardnews/07_overtime) 의 1.jpg부터 6.jpg까지 순서대로
+- 화면 문구 (이미 들어 있음): 야근
+- 캡션: [captions/0107_1200.txt](captions/0107_1200.txt)
+
+```text
+야근하는 친구에게 보내 주세요. 옆에서 자는 애라도 있으면 좀 낫습니다.
+오늘 몇 시에 퇴근하세요?
+
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#퍼피두피 #야근 #직장인공감 #골든리트리버
 ```
 
 ### 1/7 (목) 20:00 · 릴스 (영어)
