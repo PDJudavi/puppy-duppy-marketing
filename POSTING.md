@@ -1,4 +1,4 @@
-# 게시 지시서 (12/23 (수) ~ 1/2 (토))
+# 게시 지시서 (12/23 (수) ~ 1/3 (일))
 
 이 문서대로 **올리기만** 하면 됩니다. 영상, 그림, 문구는 모두 완성본입니다.
 
@@ -43,6 +43,7 @@
 | 12/31 (목) | 20:00 | 릴스 (영어) | [1231_jumps](reels/1231_jumps_en.mp4) | small dog. big jumps. / jumping into the new year |
 | 1/1 (금) | 12:00 | 릴스 (영어) | [0101_sheephat](reels/0101_sheephat_en.mp4) | new year, new hat / year of the sheep, apparently |
 | 1/2 (토) | 20:00 | 릴스 (영어) | [0102_fourcuts](reels/0102_fourcuts_en.mp4) | he insisted on four cuts / which one is your lockscreen? |
+| 1/3 (일) | 20:00 | 릴스 (영어) | [0103_clone](reels/0103_clone_en.mp4) | what if your dog lived on your screen? / same spots. we counted. |
 
 ## 날짜별 파일과 캡션
 
@@ -246,4 +247,23 @@ he insisted on four cuts 🐾
 3D로 만든 강아지예요. 모바일도 있어요!
 
 #desktoppet #puppy #poodle #photobooth
+```
+
+### 1/3 (일) 20:00 · 릴스 (영어)
+
+<img src="reels/0103_clone_cover.jpg" width="150">
+
+- 올릴 파일: [reels/0103_clone_en.mp4](reels/0103_clone_en.mp4)
+- 표지: [0103_clone_cover.jpg](reels/0103_clone_cover.jpg)
+- 화면 문구 (이미 들어 있음): what if your dog lived on your screen? / same spots. we counted.
+- 캡션: [captions/0103.txt](captions/0103.txt)
+
+```text
+what if your dog lived on your screen? 🐾
+turning a photo into a puppy is still in the works. what's your dog's name?
+
+사진 속 강아지가 걸어 나왔어요. 사진으로 만들기는 준비 중이에요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #dalmatian #dogsofinstagram
 ```
