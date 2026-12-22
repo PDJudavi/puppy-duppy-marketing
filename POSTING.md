@@ -55,8 +55,8 @@
 | 1/2 (토) | 12:00 | 릴스 (한국어) | [sheephat_ko](reels/sheephat_ko.mp4) | 양의 해라서 양이 됐어요 / 양 한 마리, 양 두 마리 / 다섯까지 못 셌어요 |
 | 1/2 (토) | 20:00 | 릴스 (영어) | [fourcuts_en](reels/fourcuts_en.mp4) | he insisted on four cuts / who is that / he blinked. / which one is your lockscreen? |
 | 1/3 (일) | 12:00 | 릴스 (한국어) | [fourcuts_ko](reels/fourcuts_ko.mp4) | 인생네컷은 찍어야 한대요 / 너 누구야 / 눈 감았다 / 몇 번째 컷을 배경화면으로? |
-| 1/3 (일) | 20:00 | 릴스 (영어) | [clone_en](reels/clone_en.mp4) | what if your dog lived on your screen? / wait / he went in. / he lives here now / still in the way. like at home. |
-| 1/4 (월) | 12:00 | 릴스 (한국어) | [clone_ko](reels/clone_ko.mp4) | 우리 집 강아지가 모니터에 산다면 / 어? / 들어갔다 / 이제 여기 살아요 / 일 방해하는 건 똑같아요 |
+| 1/3 (일) | 20:00 | 릴스 (영어) | [clone_en](reels/clone_en.mp4) | what if your dog lived on your screen? / so I sent his photo / he came out. / he lives here now |
+| 1/4 (월) | 12:00 | 릴스 (한국어) | [clone_ko](reels/clone_ko.mp4) | 우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요 |
 | 1/4 (월) | 20:00 | 릴스 (영어) | [meeting_en](reels/meeting_en.mp4) | POV: your coworker is 10 cm tall / he has a question |
 | 1/5 (화) | 12:00 | 카드뉴스 6장 | [07_overtime](cardnews/07_overtime) | 야근 |
 | 1/5 (화) | 20:00 | 릴스 (영어) | [day4_maltese_en](reels/day4_maltese_en.mp4) | he wants a 30-second break / he takes it very seriously |
@@ -455,17 +455,17 @@ one stranger, one blink. which one is your lockscreen, 1 to 4?
 
 - 올릴 파일: [reels/clone_en.mp4](reels/clone_en.mp4)
 - 표지: [clone_en_cover.jpg](reels/clone_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): what if your dog lived on your screen? / wait / he went in. / he lives here now / still in the way. like at home.
+- 화면 문구 (이미 들어 있음): what if your dog lived on your screen? / so I sent his photo / he came out. / he lives here now
 - 캡션: [captions/0103_2000.txt](captions/0103_2000.txt)
 
 ```text
 what if your dog lived on your screen? 🐾
 turning a photo into a puppy is still in the works. what's your dog's name?
 
-방 사진은 AI로 만들었고, 사진으로 강아지 만들기는 준비 중이에요.
+사진 장면은 AI로 만들었고, 사진으로 강아지 만들기는 준비 중이에요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #dalmatian #dogsofinstagram
+#desktoppet #puppy #maltese #dogsofinstagram
 ```
 
 ### 1/4 (월) 12:00 · 릴스 (한국어)
@@ -474,16 +474,16 @@ turning a photo into a puppy is still in the works. what's your dog's name?
 
 - 올릴 파일: [reels/clone_ko.mp4](reels/clone_ko.mp4)
 - 표지: [clone_ko_cover.jpg](reels/clone_ko_cover.jpg)
-- 화면 문구 (이미 들어 있음): 우리 집 강아지가 모니터에 산다면 / 어? / 들어갔다 / 이제 여기 살아요 / 일 방해하는 건 똑같아요
+- 화면 문구 (이미 들어 있음): 우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요
 - 캡션: [captions/0104_1200.txt](captions/0104_1200.txt)
 
 ```text
-들여다보더니 진짜 들어갔어요. 방 사진은 AI로 만들었고, 사진으로 강아지 만들기는 아직 준비 중이에요.
+사진을 찍어서 컴퓨터로 보냈더니 잠옷 입은 채로 나왔어요. 사진 장면은 AI로 만들었고, 사진으로 강아지 만들기는 아직 준비 중이에요.
 그 집 강아지는 이름이 뭐예요?
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #우리집강아지 #달마시안 #강아지
+#퍼피두피 #우리집강아지 #말티즈 #강아지
 ```
 
 ### 1/4 (월) 20:00 · 릴스 (영어)
