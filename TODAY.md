@@ -88,20 +88,20 @@ what should we leave out for them tonight?
 
 ## 5. 12/25 (금) 20:00 · 릴스 (영어)
 
-I woke him up / got him dressed / for a blind date / ... / 5 seconds later / now they share a bed
+he was asleep over there / so I moved him next door / oh. hearts. / it says they got closer / guess I am the third wheel
 
-<img src="reels/date_en_cover.jpg" width="240">
+<img src="reels/screen_en_cover.jpg" width="240">
 
-- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/date_en.mp4
-- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/date_en_cover.jpg
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/screen_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/screen_en_cover.jpg
 
 캡션 (그대로 붙여 넣기)
 
 ```text
-I woke him up for a blind date 🐾
-five awkward seconds, then matching pajamas. who should I set up next?
+he was asleep, so I moved him next door 🐾
+real screen recording. I am the third wheel now. what should we call this couple?
 
-자는 애를 깨워서 소개팅에 데려갔어요.
+실제 화면 녹화예요. 옮겨 줬더니 바로 하트가 나왔어요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
 #desktoppet #puppy #maltese #shibainu
@@ -109,22 +109,22 @@ five awkward seconds, then matching pajamas. who should I set up next?
 
 ## 6. 12/26 (토) 12:00 · 릴스 (한국어)
 
-자는 애를 깨워서 / 옷 입혀서 / 소개팅에 데려갔는데 / 어색하다 / 5초 뒤 / 이제 같이 자요
+저기서 자고 있길래 / 옆자리로 옮겨 줬더니 / 벌써 하트 / 더 친해졌대요 / 저만 빼고 오늘부터 1일
 
-<img src="reels/date_ko_cover.jpg" width="240">
+<img src="reels/screen_ko_cover.jpg" width="240">
 
-- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/date_ko.mp4
-- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/date_ko_cover.jpg
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/screen_ko.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/screen_ko_cover.jpg
 
 캡션 (그대로 붙여 넣기)
 
 ```text
-자는 애를 깨워서 소개팅에 데려갔습니다. 5초 어색하더니 커플 잠옷을 입었어요.
-첫 데이트에 뭐 입고 나가면 좋을까요?
+실제 화면 녹화입니다. 자는 애를 옆자리로 옮겨 줬더니 저만 빼고 오늘부터 1일이래요.
+이 커플 이름 좀 지어 주세요.
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #소개팅 #말티즈 #시바견
+#퍼피두피 #말티즈 #시바견 #강아지
 ```
 
 ## 7. 12/26 (토) 20:00 · 릴스 (영어)

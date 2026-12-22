@@ -38,8 +38,8 @@
 | 12/24 (목) | 12:00 | 릴스 (한국어) | [clone_ko](reels/clone_ko.mp4) | 우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요 |
 | 12/24 (목) | 20:00 | 릴스 (영어) | [santa_en](reels/santa_en.mp4) | Santa outsourced delivery / they get paid in treats |
 | 12/25 (금) | 12:00 | 카드뉴스 6장 | [01_santa](cardnews/01_santa) | 올해 산타는 얘네가 와요 |
-| 12/25 (금) | 20:00 | 릴스 (영어) | [date_en](reels/date_en.mp4) | I woke him up / got him dressed / for a blind date / ... / 5 seconds later / now they share a bed |
-| 12/26 (토) | 12:00 | 릴스 (한국어) | [date_ko](reels/date_ko.mp4) | 자는 애를 깨워서 / 옷 입혀서 / 소개팅에 데려갔는데 / 어색하다 / 5초 뒤 / 이제 같이 자요 |
+| 12/25 (금) | 20:00 | 릴스 (영어) | [screen_en](reels/screen_en.mp4) | he was asleep over there / so I moved him next door / oh. hearts. / it says they got closer / guess I am the third wheel |
+| 12/26 (토) | 12:00 | 릴스 (한국어) | [screen_ko](reels/screen_ko.mp4) | 저기서 자고 있길래 / 옆자리로 옮겨 줬더니 / 벌써 하트 / 더 친해졌대요 / 저만 빼고 오늘부터 1일 |
 | 12/26 (토) | 20:00 | 릴스 (영어) | [closet_en](reels/closet_en.mp4) | he has 167 outfits / and nothing to wear / he went with this. |
 | 12/27 (일) | 12:00 | 릴스 (한국어) | [closet_ko](reels/closet_ko.mp4) | 옷이 167벌 있는데 / 입을 게 없대요 / 결국 이거 하나 |
 | 12/27 (일) | 20:00 | 릴스 (영어) | [fourcuts_en](reels/fourcuts_en.mp4) | he insisted on four cuts / who is that / he blinked. / which one is your lockscreen? |
@@ -143,18 +143,18 @@ what should we leave out for them tonight?
 
 ### 12/25 (금) 20:00 · 릴스 (영어)
 
-<img src="reels/date_en_cover.jpg" width="150">
+<img src="reels/screen_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/date_en.mp4](reels/date_en.mp4)
-- 표지: [date_en_cover.jpg](reels/date_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): I woke him up / got him dressed / for a blind date / ... / 5 seconds later / now they share a bed
+- 올릴 파일: [reels/screen_en.mp4](reels/screen_en.mp4)
+- 표지: [screen_en_cover.jpg](reels/screen_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): he was asleep over there / so I moved him next door / oh. hearts. / it says they got closer / guess I am the third wheel
 - 캡션: [captions/1225_2000.txt](captions/1225_2000.txt)
 
 ```text
-I woke him up for a blind date 🐾
-five awkward seconds, then matching pajamas. who should I set up next?
+he was asleep, so I moved him next door 🐾
+real screen recording. I am the third wheel now. what should we call this couple?
 
-자는 애를 깨워서 소개팅에 데려갔어요.
+실제 화면 녹화예요. 옮겨 줬더니 바로 하트가 나왔어요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
 #desktoppet #puppy #maltese #shibainu
@@ -162,20 +162,20 @@ five awkward seconds, then matching pajamas. who should I set up next?
 
 ### 12/26 (토) 12:00 · 릴스 (한국어)
 
-<img src="reels/date_ko_cover.jpg" width="150">
+<img src="reels/screen_ko_cover.jpg" width="150">
 
-- 올릴 파일: [reels/date_ko.mp4](reels/date_ko.mp4)
-- 표지: [date_ko_cover.jpg](reels/date_ko_cover.jpg)
-- 화면 문구 (이미 들어 있음): 자는 애를 깨워서 / 옷 입혀서 / 소개팅에 데려갔는데 / 어색하다 / 5초 뒤 / 이제 같이 자요
+- 올릴 파일: [reels/screen_ko.mp4](reels/screen_ko.mp4)
+- 표지: [screen_ko_cover.jpg](reels/screen_ko_cover.jpg)
+- 화면 문구 (이미 들어 있음): 저기서 자고 있길래 / 옆자리로 옮겨 줬더니 / 벌써 하트 / 더 친해졌대요 / 저만 빼고 오늘부터 1일
 - 캡션: [captions/1226_1200.txt](captions/1226_1200.txt)
 
 ```text
-자는 애를 깨워서 소개팅에 데려갔습니다. 5초 어색하더니 커플 잠옷을 입었어요.
-첫 데이트에 뭐 입고 나가면 좋을까요?
+실제 화면 녹화입니다. 자는 애를 옆자리로 옮겨 줬더니 저만 빼고 오늘부터 1일이래요.
+이 커플 이름 좀 지어 주세요.
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #소개팅 #말티즈 #시바견
+#퍼피두피 #말티즈 #시바견 #강아지
 ```
 
 ### 12/26 (토) 20:00 · 릴스 (영어)
