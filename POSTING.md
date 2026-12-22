@@ -1,4 +1,4 @@
-# 게시 지시서 (12/24 (목) ~ 1/7 (목))
+# 게시 지시서 (12/23 (수) ~ 1/7 (목))
 
 이 문서대로 **올리기만** 하면 됩니다. 영상, 그림, 문구는 모두 완성본입니다.
 
@@ -34,7 +34,8 @@
 
 | 날짜 | 시각 | 종류 | 파일 | 화면 문구 |
 |---|---|---|---|---|
-| 12/24 (목) | 12:00 | 릴스 (한국어) | [someone_ko](reels/someone_ko.mp4) | 내 모니터에 누가 산다 |
+| 12/23 (수) | 20:00 | 릴스 (영어) | [clone_en](reels/clone_en.mp4) | what if your dog lived on your screen? / so I sent his photo / he came out. / he lives here now |
+| 12/24 (목) | 12:00 | 릴스 (한국어) | [clone_ko](reels/clone_ko.mp4) | 우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요 |
 | 12/24 (목) | 20:00 | 릴스 (영어) | [santa_en](reels/santa_en.mp4) | Santa outsourced delivery / they get paid in treats |
 | 12/25 (금) | 12:00 | 카드뉴스 6장 | [01_santa](cardnews/01_santa) | 올해 산타는 얘네가 와요 |
 | 12/25 (금) | 20:00 | 릴스 (영어) | [day1_pomeranian_en](reels/day1_pomeranian_en.mp4) | my cursor has a new best friend |
@@ -52,37 +53,56 @@
 | 12/31 (목) | 20:00 | 릴스 (영어) | [jumps_en](reels/jumps_en.mp4) | he has to jump over 2026 / so he trained. / hello, 2027. |
 | 1/1 (금) | 12:00 | 릴스 (한국어) | [jumps_ko](reels/jumps_ko.mp4) | 2026년을 넘어야 하는데 / 그래서 훈련했다 / 안녕, 2027 |
 | 1/1 (금) | 20:00 | 릴스 (영어) | [sheephat_en](reels/sheephat_en.mp4) | year of the sheep. he took it seriously. / one sheep, two sheep... / works every time |
-| 1/2 (토) | 12:00 | 릴스 (한국어) | [sheephat_ko](reels/sheephat_ko.mp4) | 양의 해라서 양이 됐어요 / 양 한 마리, 양 두 마리 / 다섯까지 못 셌어요 |
+| 1/2 (토) | 12:00 | 릴스 (한국어) | [someone_ko](reels/someone_ko.mp4) | 내 모니터에 누가 산다 |
 | 1/2 (토) | 20:00 | 릴스 (영어) | [fourcuts_en](reels/fourcuts_en.mp4) | he insisted on four cuts / who is that / he blinked. / which one is your lockscreen? |
 | 1/3 (일) | 12:00 | 릴스 (한국어) | [fourcuts_ko](reels/fourcuts_ko.mp4) | 인생네컷은 찍어야 한대요 / 너 누구야 / 눈 감았다 / 몇 번째 컷을 배경화면으로? |
-| 1/3 (일) | 20:00 | 릴스 (영어) | [clone_en](reels/clone_en.mp4) | what if your dog lived on your screen? / so I sent his photo / he came out. / he lives here now |
-| 1/4 (월) | 12:00 | 릴스 (한국어) | [clone_ko](reels/clone_ko.mp4) | 우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요 |
+| 1/3 (일) | 20:00 | 릴스 (영어) | [date_en](reels/date_en.mp4) | I woke him up / got him dressed / for a blind date / ... / 5 seconds later / now they share a bed |
+| 1/4 (월) | 12:00 | 릴스 (한국어) | [sheephat_ko](reels/sheephat_ko.mp4) | 양의 해라서 양이 됐어요 / 양 한 마리, 양 두 마리 / 다섯까지 못 셌어요 |
 | 1/4 (월) | 20:00 | 릴스 (영어) | [meeting_en](reels/meeting_en.mp4) | POV: your coworker is 10 cm tall / he has a question |
 | 1/5 (화) | 12:00 | 카드뉴스 6장 | [07_overtime](cardnews/07_overtime) | 야근 |
 | 1/5 (화) | 20:00 | 릴스 (영어) | [day4_maltese_en](reels/day4_maltese_en.mp4) | he wants a 30-second break / he takes it very seriously |
 | 1/6 (수) | 12:00 | 릴스 (한국어) | [date_ko](reels/date_ko.mp4) | 자는 애를 깨워서 / 옷 입혀서 / 소개팅에 데려갔는데 / 어색하다 / 5초 뒤 / 이제 같이 자요 |
 | 1/6 (수) | 20:00 | 릴스 (영어) | [day5_shiba_en](reels/day5_shiba_en.mp4) | I said "sit" / not that / also not that / oh, now he sits |
 | 1/7 (목) | 12:00 | 카드뉴스 6장 | [08_minigames](cardnews/08_minigames) | 쉬는 시간엔 미니게임 10가지 |
-| 1/7 (목) | 20:00 | 릴스 (영어) | [date_en](reels/date_en.mp4) | I woke him up / got him dressed / for a blind date / ... / 5 seconds later / now they share a bed |
+| 1/7 (목) | 20:00 | 릴스 (영어) | [vote_en](reels/vote_en.mp4) | which one moves in next? (1 husky, 2 poodle, 3 samoyed, 4 dachshund) |
 
 ## 날짜별 파일과 캡션
 
+### 12/23 (수) 20:00 · 릴스 (영어)
+
+<img src="reels/clone_en_cover.jpg" width="150">
+
+- 올릴 파일: [reels/clone_en.mp4](reels/clone_en.mp4)
+- 표지: [clone_en_cover.jpg](reels/clone_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): what if your dog lived on your screen? / so I sent his photo / he came out. / he lives here now
+- 캡션: [captions/1223_2000.txt](captions/1223_2000.txt)
+
+```text
+what if your dog lived on your screen? 🐾
+turning a photo into a puppy is still in the works. what's your dog's name?
+
+사진 장면은 AI로 만들었고, 사진으로 강아지 만들기는 준비 중이에요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #maltese #dogsofinstagram
+```
+
 ### 12/24 (목) 12:00 · 릴스 (한국어)
 
-<img src="reels/someone_ko_cover.jpg" width="150">
+<img src="reels/clone_ko_cover.jpg" width="150">
 
-- 올릴 파일: [reels/someone_ko.mp4](reels/someone_ko.mp4)
-- 표지: [someone_ko_cover.jpg](reels/someone_ko_cover.jpg)
-- 화면 문구 (이미 들어 있음): 내 모니터에 누가 산다
+- 올릴 파일: [reels/clone_ko.mp4](reels/clone_ko.mp4)
+- 표지: [clone_ko_cover.jpg](reels/clone_ko_cover.jpg)
+- 화면 문구 (이미 들어 있음): 우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요
 - 캡션: [captions/1224_1200.txt](captions/1224_1200.txt)
 
 ```text
-보고서 쓰는데 자꾸 쳐다봐서 결국 놀아 줬습니다.
-여러분이라면 어떤 견종을 데려오실래요?
+사진을 찍어서 컴퓨터로 보냈더니 잠옷 입은 채로 나왔어요. 사진 장면은 AI로 만들었고, 사진으로 강아지 만들기는 아직 준비 중이에요.
+그 집 강아지는 이름이 뭐예요?
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #바탕화면꾸미기 #데스크테리어 #강아지
+#퍼피두피 #우리집강아지 #말티즈 #강아지
 ```
 
 ### 12/24 (목) 20:00 · 릴스 (영어)
@@ -396,20 +416,20 @@ how many can you count before you fall asleep?
 
 ### 1/2 (토) 12:00 · 릴스 (한국어)
 
-<img src="reels/sheephat_ko_cover.jpg" width="150">
+<img src="reels/someone_ko_cover.jpg" width="150">
 
-- 올릴 파일: [reels/sheephat_ko.mp4](reels/sheephat_ko.mp4)
-- 표지: [sheephat_ko_cover.jpg](reels/sheephat_ko_cover.jpg)
-- 화면 문구 (이미 들어 있음): 양의 해라서 양이 됐어요 / 양 한 마리, 양 두 마리 / 다섯까지 못 셌어요
+- 올릴 파일: [reels/someone_ko.mp4](reels/someone_ko.mp4)
+- 표지: [someone_ko_cover.jpg](reels/someone_ko_cover.jpg)
+- 화면 문구 (이미 들어 있음): 내 모니터에 누가 산다
 - 캡션: [captions/0102_1200.txt](captions/0102_1200.txt)
 
 ```text
-양을 세다가 양이 먼저 잠들었습니다.
-몇 마리까지 세 보셨어요?
+보고서 쓰는데 자꾸 쳐다봐서 결국 놀아 줬습니다.
+여러분이라면 어떤 견종을 데려오실래요?
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #양의해 #포메라니안 #강아지
+#퍼피두피 #바탕화면꾸미기 #데스크테리어 #강아지
 ```
 
 ### 1/2 (토) 20:00 · 릴스 (영어)
@@ -451,39 +471,39 @@ one stranger, one blink. which one is your lockscreen, 1 to 4?
 
 ### 1/3 (일) 20:00 · 릴스 (영어)
 
-<img src="reels/clone_en_cover.jpg" width="150">
+<img src="reels/date_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/clone_en.mp4](reels/clone_en.mp4)
-- 표지: [clone_en_cover.jpg](reels/clone_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): what if your dog lived on your screen? / so I sent his photo / he came out. / he lives here now
+- 올릴 파일: [reels/date_en.mp4](reels/date_en.mp4)
+- 표지: [date_en_cover.jpg](reels/date_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): I woke him up / got him dressed / for a blind date / ... / 5 seconds later / now they share a bed
 - 캡션: [captions/0103_2000.txt](captions/0103_2000.txt)
 
 ```text
-what if your dog lived on your screen? 🐾
-turning a photo into a puppy is still in the works. what's your dog's name?
+I woke him up for a blind date 🐾
+five awkward seconds, then matching pajamas. who should I set up next?
 
-사진 장면은 AI로 만들었고, 사진으로 강아지 만들기는 준비 중이에요.
+자는 애를 깨워서 소개팅에 데려갔어요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #maltese #dogsofinstagram
+#desktoppet #puppy #maltese #shibainu
 ```
 
 ### 1/4 (월) 12:00 · 릴스 (한국어)
 
-<img src="reels/clone_ko_cover.jpg" width="150">
+<img src="reels/sheephat_ko_cover.jpg" width="150">
 
-- 올릴 파일: [reels/clone_ko.mp4](reels/clone_ko.mp4)
-- 표지: [clone_ko_cover.jpg](reels/clone_ko_cover.jpg)
-- 화면 문구 (이미 들어 있음): 우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요
+- 올릴 파일: [reels/sheephat_ko.mp4](reels/sheephat_ko.mp4)
+- 표지: [sheephat_ko_cover.jpg](reels/sheephat_ko_cover.jpg)
+- 화면 문구 (이미 들어 있음): 양의 해라서 양이 됐어요 / 양 한 마리, 양 두 마리 / 다섯까지 못 셌어요
 - 캡션: [captions/0104_1200.txt](captions/0104_1200.txt)
 
 ```text
-사진을 찍어서 컴퓨터로 보냈더니 잠옷 입은 채로 나왔어요. 사진 장면은 AI로 만들었고, 사진으로 강아지 만들기는 아직 준비 중이에요.
-그 집 강아지는 이름이 뭐예요?
+양을 세다가 양이 먼저 잠들었습니다.
+몇 마리까지 세 보셨어요?
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #우리집강아지 #말티즈 #강아지
+#퍼피두피 #양의해 #포메라니안 #강아지
 ```
 
 ### 1/4 (월) 20:00 · 릴스 (영어)
@@ -597,19 +617,19 @@ he understood the whole time. what does your dog pretend not to hear?
 
 ### 1/7 (목) 20:00 · 릴스 (영어)
 
-<img src="reels/date_en_cover.jpg" width="150">
+<img src="reels/vote_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/date_en.mp4](reels/date_en.mp4)
-- 표지: [date_en_cover.jpg](reels/date_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): I woke him up / got him dressed / for a blind date / ... / 5 seconds later / now they share a bed
+- 올릴 파일: [reels/vote_en.mp4](reels/vote_en.mp4)
+- 표지: [vote_en_cover.jpg](reels/vote_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): which one moves in next? (1 husky, 2 poodle, 3 samoyed, 4 dachshund)
 - 캡션: [captions/0107_2000.txt](captions/0107_2000.txt)
 
 ```text
-I woke him up for a blind date 🐾
-five awkward seconds, then matching pajamas. who should I set up next?
+which one moves in next? 🐾
+1, 2, 3 or 4. I will count every vote.
 
-자는 애를 깨워서 소개팅에 데려갔어요.
+댓글에 번호를 남겨 주세요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #maltese #shibainu
+#desktoppet #puppy #dogsofinstagram
 ```

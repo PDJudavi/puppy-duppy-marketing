@@ -1,26 +1,47 @@
-# 오늘 올릴 것: 12/24 (목), 2개 (한국 시간)
+# 다음에 올릴 것 3개, 위에서부터 순서대로 (한국 시간)
 
-## 1. 12:00 · 릴스 (한국어)
+## 1. 12/23 (수) 20:00 · 릴스 (영어)
 
-내 모니터에 누가 산다
+what if your dog lived on your screen? / so I sent his photo / he came out. / he lives here now
 
-<img src="reels/someone_ko_cover.jpg" width="240">
+<img src="reels/clone_en_cover.jpg" width="240">
 
-- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/someone_ko.mp4
-- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/someone_ko_cover.jpg
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/clone_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/clone_en_cover.jpg
 
 캡션 (그대로 붙여 넣기)
 
 ```text
-보고서 쓰는데 자꾸 쳐다봐서 결국 놀아 줬습니다.
-여러분이라면 어떤 견종을 데려오실래요?
+what if your dog lived on your screen? 🐾
+turning a photo into a puppy is still in the works. what's your dog's name?
+
+사진 장면은 AI로 만들었고, 사진으로 강아지 만들기는 준비 중이에요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #maltese #dogsofinstagram
+```
+
+## 2. 12/24 (목) 12:00 · 릴스 (한국어)
+
+우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요
+
+<img src="reels/clone_ko_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/clone_ko.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/clone_ko_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+사진을 찍어서 컴퓨터로 보냈더니 잠옷 입은 채로 나왔어요. 사진 장면은 AI로 만들었고, 사진으로 강아지 만들기는 아직 준비 중이에요.
+그 집 강아지는 이름이 뭐예요?
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #바탕화면꾸미기 #데스크테리어 #강아지
+#퍼피두피 #우리집강아지 #말티즈 #강아지
 ```
 
-## 2. 20:00 · 릴스 (영어)
+## 3. 12/24 (목) 20:00 · 릴스 (영어)
 
 Santa outsourced delivery / they get paid in treats
 
