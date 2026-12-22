@@ -1,4 +1,4 @@
-# 다음에 올릴 것 11개, 위에서부터 순서대로 (한국 시간)
+# 다음에 올릴 것 15개, 위에서부터 순서대로 (한국 시간)
 
 ## 1. 12/23 (수) 20:00 · 릴스 (영어)
 
@@ -210,6 +210,88 @@ one stranger, one blink. which one is your lockscreen, 1 to 4?
 ```
 
 ## 11. 12/28 (월) 20:00 · 릴스 (영어)
+
+first date. going great. / he fell asleep / second date is tomorrow
+
+<img src="reels/nap_en_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/nap_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/nap_en_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+first date. he fell asleep 🐾
+filmed on my actual monitor. would you give him a second date?
+
+첫 데이트에서 잠들었어요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #shibainu #maltese
+```
+
+## 12. 12/29 (화) 12:00 · 릴스 (한국어)
+
+첫 데이트 분위기 좋아요 / 자네요 / 내일 또 보기로 했어요
+
+<img src="reels/nap_ko_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/nap_ko.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/nap_ko_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+제 모니터를 직접 찍은 영상입니다. 첫 데이트인데 잠들었어요.
+두 번째 데이트, 허락하시겠어요?
+
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#퍼피두피 #시바견 #말티즈 #강아지
+```
+
+## 13. 12/29 (화) 20:00 · 릴스 (영어)
+
+I picked him up for one second / so he left / now this one has questions
+
+<img src="reels/pickup_en_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/pickup_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/pickup_en_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+I picked him up for one second 🐾
+filmed on my actual monitor. how do I explain this to the other one?
+
+잠깐 들었을 뿐인데 가 버렸어요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #shibainu #maltese
+```
+
+## 14. 12/30 (수) 12:00 · 릴스 (한국어)
+
+잠깐 들었을 뿐인데 / 가 버렸어요 / 남은 애가 설명하래요
+
+<img src="reels/pickup_ko_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/pickup_ko.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/pickup_ko_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+제 모니터를 직접 찍은 영상입니다. 잠깐 들었을 뿐인데 가 버렸어요.
+남은 애한테 뭐라고 설명하죠?
+
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#퍼피두피 #시바견 #말티즈 #강아지
+```
+
+## 15. 12/30 (수) 20:00 · 릴스 (영어)
 
 my cursor has a new best friend
 
