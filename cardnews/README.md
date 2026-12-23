@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1 | 12/24 (목) | [01_santa](01_santa) | <img src="01_santa/1.jpg" width="120"> |
 | 2 | 12/28 (월) | [02_intro_en](02_intro_en) | <img src="02_intro_en/1.jpg" width="120"> |
-| 3 | 12/31 (목) | [03_grooming](03_grooming) | <img src="03_grooming/1.jpg" width="120"> |
+| 3 | 12/31 (목) | [03_care](03_care) | <img src="03_care/1.jpg" width="120"> |
 | 4 | 1/4 (월) | [04_training](04_training) | <img src="04_training/1.jpg" width="120"> |
 | 5 | 1/7 (목) | [05_faces](05_faces) | <img src="05_faces/1.jpg" width="120"> |
 | 6 | 1/8 (금) | [06_closet](06_closet) | <img src="06_closet/1.jpg" width="120"> |

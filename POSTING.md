@@ -51,7 +51,7 @@
 | 12/29 (화) | 20:00 | 릴스 (영어) | [helper_en](reels/helper_en.mp4) | I hired him to help me work / writing / meetings / paperwork / so I promoted him |
 | 12/30 (수) | 12:00 | 릴스 (한국어) | [nap_ko](reels/nap_ko.mp4) | 첫 데이트 분위기 좋아요 / 자네요 / 내일 또 보기로 했어요 |
 | 12/30 (수) | 20:00 | 릴스 (영어) | [day1_pomeranian_en](reels/day1_pomeranian_en.mp4) | my cursor has a new best friend |
-| 12/31 (목) | 12:00 | 카드뉴스 6장 | [03_grooming](cardnews/03_grooming) | 머리만 살려 주세요 |
+| 12/31 (목) | 12:00 | 카드뉴스 6장 | [03_care](cardnews/03_care) | 밥 줄 때까지 안 비킵니다 |
 | 12/31 (목) | 20:00 | 릴스 (영어) | [jumps_en](reels/jumps_en.mp4) | he has to jump over 2026 / so he trained. / hello, 2027. |
 | 1/1 (금) | 12:00 | 릴스 (한국어) | [jumps_ko](reels/jumps_ko.mp4) | 2026년을 넘어야 하는데 / 그래서 훈련했다 / 안녕, 2027 |
 | 1/1 (금) | 20:00 | 릴스 (영어) | [sheephat_en](reels/sheephat_en.mp4) | year of the sheep. he took it seriously. / one sheep, two sheep... / works every time |
@@ -350,19 +350,19 @@ follow for day 2.
 
 ### 12/31 (목) 12:00 · 카드뉴스 6장
 
-<img src="cardnews/03_grooming/1.jpg" width="150">
+<img src="cardnews/03_care/1.jpg" width="150">
 
-- 올릴 파일: [cardnews/03_grooming](cardnews/03_grooming) 의 1.jpg부터 6.jpg까지 순서대로
-- 화면 문구 (이미 들어 있음): 머리만 살려 주세요
+- 올릴 파일: [cardnews/03_care](cardnews/03_care) 의 1.jpg부터 6.jpg까지 순서대로
+- 화면 문구 (이미 들어 있음): 밥 줄 때까지 안 비킵니다
 - 캡션: [captions/1231_1200.txt](captions/1231_1200.txt)
 
 ```text
-머리만 살려 달라고 했어요. 부위마다 털 길이를 바꿀 수 있고 털색도 골라요.
-어떤 컷이 제일 어울리나요?
+밥 달라고 비키질 않아서 먼저 먹였습니다. 간식까지 줬더니 배가 좀 나왔어요.
+간식은 하루에 몇 개까지 괜찮을까요?
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #강아지미용 #푸들 #강아지
+#퍼피두피 #강아지간식 #시바견 #강아지
 ```
 
 ### 12/31 (목) 20:00 · 릴스 (영어)
