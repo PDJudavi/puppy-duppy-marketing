@@ -46,9 +46,9 @@
 | 12/27 (일) | 12:00 | 릴스 (한국어) | [fourcuts_ko](reels/fourcuts_ko.mp4) | 인생네컷은 찍어야 한대요 / 너 누구야 / 눈 감았다 / 몇 번째 컷을 배경화면으로? |
 | 12/27 (일) | 20:00 | 릴스 (영어) | [nap_en](reels/nap_en.mp4) | first date. going great. / he fell asleep / second date is tomorrow |
 | 12/28 (월) | 12:00 | 카드뉴스 6장 (영어) | [02_intro_en](cardnews/02_intro_en) | starting today, a puppy lives on my monitor |
-| 12/28 (월) | 20:00 | 릴스 (영어) | [pickup_en](reels/pickup_en.mp4) | I picked him up for one second / so he left / now this one has questions |
+| 12/28 (월) | 20:00 | 릴스 (영어) | [nodog_en](reels/nodog_en.mp4) | POV: you can't get a real dog / no space / no yard / no time / so he moved into my monitor / he read the lease / it says nothing about monitors |
 | 12/29 (화) | 12:00 | 릴스 (한국어) | [closet_ko](reels/closet_ko.mp4) | 옷이 167벌 있는데 / 입을 게 없대요 / 결국 이거 하나 |
-| 12/29 (화) | 20:00 | 릴스 (영어) | [typing_en](reels/typing_en.mp4) | he judges my typing speed / he saw the typo |
+| 12/29 (화) | 20:00 | 릴스 (영어) | [helper_en](reels/helper_en.mp4) | I hired him to help me work / writing / meetings / paperwork / so I promoted him |
 | 12/30 (수) | 12:00 | 릴스 (한국어) | [nap_ko](reels/nap_ko.mp4) | 첫 데이트 분위기 좋아요 / 자네요 / 내일 또 보기로 했어요 |
 | 12/30 (수) | 20:00 | 릴스 (영어) | [day1_pomeranian_en](reels/day1_pomeranian_en.mp4) | my cursor has a new best friend |
 | 12/31 (목) | 12:00 | 카드뉴스 6장 | [03_grooming](cardnews/03_grooming) | 머리만 살려 주세요 |
@@ -58,11 +58,11 @@
 | 1/2 (토) | 12:00 | 릴스 (한국어) | [sheephat_ko](reels/sheephat_ko.mp4) | 양의 해라서 양이 됐어요 / 양 한 마리, 양 두 마리 / 다섯까지 못 셌어요 |
 | 1/2 (토) | 20:00 | 릴스 (영어) | [day2_beagle_en](reels/day2_beagle_en.mp4) | don't move the window / he was sitting there |
 | 1/3 (일) | 12:00 | 릴스 (한국어) | [pickup_ko](reels/pickup_ko.mp4) | 잠깐 들었을 뿐인데 / 가 버렸어요 / 남은 애가 설명하래요 |
-| 1/3 (일) | 20:00 | 릴스 (영어) | [vote_en](reels/vote_en.mp4) | which one moves in next? (1 husky, 2 poodle, 3 samoyed, 4 dachshund) |
+| 1/3 (일) | 20:00 | 릴스 (영어) | [cursorhunt_en](reels/cursorhunt_en.mp4) | he spotted my cursor / 3, 2, 1 / missed / missed again / I needed that / so I got a second mouse / he got a second dog |
 | 1/4 (월) | 12:00 | 카드뉴스 6장 | [04_training](cardnews/04_training) | "앉아!" 했는데 이래요 |
 | 1/4 (월) | 20:00 | 릴스 (영어) | [day3_corgi_en](reels/day3_corgi_en.mp4) | short legs, very busy / okay. done. |
 | 1/5 (화) | 12:00 | 릴스 (한국어) | [outfits_ko](reels/outfits_ko.mp4) | 몇 번이 제일 귀여워요? |
-| 1/5 (화) | 20:00 | 릴스 (영어) | [overtime_en](reels/overtime_en.mp4) | send this to your overtime buddy / he says go home |
+| 1/5 (화) | 20:00 | 릴스 (영어) | [ignored_en](reels/ignored_en.mp4) | POV: you ignore him for 5 minutes / he's fine / he's not fine / one bone later / we are good again / this is his 4th bone today |
 | 1/6 (수) | 12:00 | 릴스 (한국어) | [someone_ko](reels/someone_ko.mp4) | 내 모니터에 누가 산다 |
 | 1/6 (수) | 20:00 | 릴스 (영어) | [day4_maltese_en](reels/day4_maltese_en.mp4) | he wants a 30-second break / he takes it very seriously |
 | 1/7 (목) | 12:00 | 카드뉴스 6장 | [05_faces](cardnews/05_faces) | 얼굴 |
@@ -256,21 +256,21 @@ follow along, he's still settling in. what should I name him?
 
 ### 12/28 (월) 20:00 · 릴스 (영어)
 
-<img src="reels/pickup_en_cover.jpg" width="150">
+<img src="reels/nodog_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/pickup_en.mp4](reels/pickup_en.mp4)
-- 표지: [pickup_en_cover.jpg](reels/pickup_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): I picked him up for one second / so he left / now this one has questions
+- 올릴 파일: [reels/nodog_en.mp4](reels/nodog_en.mp4)
+- 표지: [nodog_en_cover.jpg](reels/nodog_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): POV: you can't get a real dog / no space / no yard / no time / so he moved into my monitor / he read the lease / it says nothing about monitors
 - 캡션: [captions/1228_2000.txt](captions/1228_2000.txt)
 
 ```text
-I picked him up for one second 🐾
-filmed on my actual monitor. how do I explain this to the other one?
+POV: you can't get a real dog, so he moved into my monitor 🐾
+he read the lease. it says nothing about monitors. what's your reason you can't have a dog?
 
-잠깐 들었을 뿐인데 가 버렸어요.
+계약서에 모니터 얘기는 없대요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #shibainu #maltese
+#desktoppet #puppy #pomeranian #nopets
 ```
 
 ### 12/29 (화) 12:00 · 릴스 (한국어)
@@ -293,21 +293,21 @@ filmed on my actual monitor. how do I explain this to the other one?
 
 ### 12/29 (화) 20:00 · 릴스 (영어)
 
-<img src="reels/typing_en_cover.jpg" width="150">
+<img src="reels/helper_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/typing_en.mp4](reels/typing_en.mp4)
-- 표지: [typing_en_cover.jpg](reels/typing_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): he judges my typing speed / he saw the typo
+- 올릴 파일: [reels/helper_en.mp4](reels/helper_en.mp4)
+- 표지: [helper_en_cover.jpg](reels/helper_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): I hired him to help me work / writing / meetings / paperwork / so I promoted him
 - 캡션: [captions/1229_2000.txt](captions/1229_2000.txt)
 
 ```text
-he judges my typing speed 🐾
-11 wpm and two typos. how fast do you type?
+I hired him to help me work 🐾
+zero tasks done, employee of the month anyway. what would you hire him for?
 
-오타도 다 보고 있어요.
+도와준다더니 승진만 했어요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #schnauzer #worklife
+#desktoppet #puppy #maltese #worklife
 ```
 
 ### 12/30 (수) 12:00 · 릴스 (한국어)
@@ -479,21 +479,21 @@ follow for day 3.
 
 ### 1/3 (일) 20:00 · 릴스 (영어)
 
-<img src="reels/vote_en_cover.jpg" width="150">
+<img src="reels/cursorhunt_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/vote_en.mp4](reels/vote_en.mp4)
-- 표지: [vote_en_cover.jpg](reels/vote_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): which one moves in next? (1 husky, 2 poodle, 3 samoyed, 4 dachshund)
+- 올릴 파일: [reels/cursorhunt_en.mp4](reels/cursorhunt_en.mp4)
+- 표지: [cursorhunt_en_cover.jpg](reels/cursorhunt_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): he spotted my cursor / 3, 2, 1 / missed / missed again / I needed that / so I got a second mouse / he got a second dog
 - 캡션: [captions/0103_2000.txt](captions/0103_2000.txt)
 
 ```text
-which one moves in next? 🐾
-1, 2, 3 or 4. I will count every vote.
+he caught my cursor, so I got a second mouse 🐾
+he got a second dog. should I buy a third mouse?
 
-댓글에 번호를 남겨 주세요.
+커서를 잡아서 깔고 앉았어요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #dogsofinstagram
+#desktoppet #puppy #shibainu #maltese
 ```
 
 ### 1/4 (월) 12:00 · 카드뉴스 6장
@@ -553,21 +553,21 @@ follow for day 4.
 
 ### 1/5 (화) 20:00 · 릴스 (영어)
 
-<img src="reels/overtime_en_cover.jpg" width="150">
+<img src="reels/ignored_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/overtime_en.mp4](reels/overtime_en.mp4)
-- 표지: [overtime_en_cover.jpg](reels/overtime_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): send this to your overtime buddy / he says go home
+- 올릴 파일: [reels/ignored_en.mp4](reels/ignored_en.mp4)
+- 표지: [ignored_en_cover.jpg](reels/ignored_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): POV: you ignore him for 5 minutes / he's fine / he's not fine / one bone later / we are good again / this is his 4th bone today
 - 캡션: [captions/0105_2000.txt](captions/0105_2000.txt)
 
 ```text
-send this to your overtime buddy 🐾
-he woke up just to tell you to go home. who needs to hear it?
+POV: you ignore him for 5 minutes 🐾
+I think he does this on purpose. how long can you ignore this face?
 
-이제 집에 가래요.
+5분 무시했더니 등을 돌렸어요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #goldenretriever #worklife
+#desktoppet #puppy #shibainu #pov
 ```
 
 ### 1/6 (수) 12:00 · 릴스 (한국어)
