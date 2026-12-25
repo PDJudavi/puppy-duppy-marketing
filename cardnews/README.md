@@ -6,17 +6,16 @@
 
 | 순서 | 날짜 | 폴더 | 첫 장 |
 |---|---|---|---|
-| 1 | 12/24 (목) | [01_santa](01_santa) | <img src="01_santa/1.jpg" width="120"> |
-| 2 | 12/28 (월) | [02_intro_en](02_intro_en) | <img src="02_intro_en/1.jpg" width="120"> |
-| 3 | 12/31 (목) | [03_care](03_care) | <img src="03_care/1.jpg" width="120"> |
+| 1 | 12/28 (월) | [01_intro_en](01_intro_en) | <img src="01_intro_en/1.jpg" width="120"> |
+| 2 | 12/31 (목) | [02_care](02_care) | <img src="02_care/1.jpg" width="120"> |
+| 3 | 1/3 (일) | [03_closet](03_closet) | <img src="03_closet/1.jpg" width="120"> |
 | 4 | 1/4 (월) | [04_training](04_training) | <img src="04_training/1.jpg" width="120"> |
-| 5 | 1/7 (목) | [05_faces](05_faces) | <img src="05_faces/1.jpg" width="120"> |
-| 6 | 1/8 (금) | [06_closet](06_closet) | <img src="06_closet/1.jpg" width="120"> |
-| 7 | 1/9 (토) | [07_overtime](07_overtime) | <img src="07_overtime/1.jpg" width="120"> |
-| 8 | 1/10 (일) | [08_minigames](08_minigames) | <img src="08_minigames/1.jpg" width="120"> |
-| 9 | 1/11 (월) | [09_rocket](09_rocket) | <img src="09_rocket/1.jpg" width="120"> |
-| 10 | 1/12 (화) | [10_buy_the_dip](10_buy_the_dip) | <img src="10_buy_the_dip/1.jpg" width="120"> |
-| 11 | 1/13 (수) | [11_everyone_but_me](11_everyone_but_me) | <img src="11_everyone_but_me/1.jpg" width="120"> |
-| 12 | 1/14 (목) | [12_no_shedding](12_no_shedding) | <img src="12_no_shedding/1.jpg" width="120"> |
-| 13 | 1/15 (금) | [13_see_you_soon](13_see_you_soon) | <img src="13_see_you_soon/1.jpg" width="120"> |
-| 14 | 1/16 (토) | [14_group_photo](14_group_photo) | <img src="14_group_photo/1.jpg" width="120"> |
+| 5 | 1/5 (화) | [05_overtime](05_overtime) | <img src="05_overtime/1.jpg" width="120"> |
+| 6 | 1/7 (목) | [06_faces](06_faces) | <img src="06_faces/1.jpg" width="120"> |
+| 7 | 1/8 (금) | [07_minigames](07_minigames) | <img src="07_minigames/1.jpg" width="120"> |
+| 8 | 1/9 (토) | [08_rocket](08_rocket) | <img src="08_rocket/1.jpg" width="120"> |
+| 9 | 1/10 (일) | [09_buy_the_dip](09_buy_the_dip) | <img src="09_buy_the_dip/1.jpg" width="120"> |
+| 10 | 1/11 (월) | [10_everyone_but_me](10_everyone_but_me) | <img src="10_everyone_but_me/1.jpg" width="120"> |
+| 11 | 1/12 (화) | [11_no_shedding](11_no_shedding) | <img src="11_no_shedding/1.jpg" width="120"> |
+| 12 | 1/13 (수) | [12_see_you_soon](12_see_you_soon) | <img src="12_see_you_soon/1.jpg" width="120"> |
+| 13 | 1/14 (목) | [13_group_photo](13_group_photo) | <img src="13_group_photo/1.jpg" width="120"> |

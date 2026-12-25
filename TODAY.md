@@ -24,23 +24,24 @@
 
 ## 2. 12/25 (금) 20:00 · 릴스 (영어)
 
-he has 167 outfits / and nothing to wear / he went with this.
+a puppy lives in my monitor / better together
 
-<img src="reels/closet_en_cover.jpg" width="240">
+<img src="reels/pawstar_en_cover.jpg" width="240">
 
-- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/closet_en.mp4
-- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/closet_en_cover.jpg
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/pawstar_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/pawstar_en_cover.jpg
 
 캡션 (그대로 붙여 넣기)
 
 ```text
-167 outfits and nothing to wear 🐾
-which number would you have picked, 1 to 8?
+a puppy lives in my monitor 🐾
+it takes five to make a star.
+who are your other four? tag them, and follow along.
 
-옷이 많아도 입을 게 없대요.
+다섯이 앞발을 모으면 별이 돼요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #bichonfrise #dogfashion
+#desktoppet #puppy #maltese #bettertogether #dogstagram
 ```
 
 ## 3. 12/26 (토) 12:00 · 릴스 (한국어)
@@ -65,23 +66,24 @@ which number would you have picked, 1 to 8?
 
 ## 4. 12/26 (토) 20:00 · 릴스 (영어)
 
-he was asleep over there / so I moved him next door / oh. hearts. / it says they got closer / guess I am the third wheel
+a puppy lives in my monitor / which one are you today?
 
-<img src="reels/screen_en_cover.jpg" width="240">
+<img src="reels/ninecuts_en_cover.jpg" width="240">
 
-- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/screen_en.mp4
-- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/screen_en_cover.jpg
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/ninecuts_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/ninecuts_en_cover.jpg
 
 캡션 (그대로 붙여 넣기)
 
 ```text
-he was asleep, so I moved him next door 🐾
-real screen recording. I am the third wheel now. what should we call this couple?
+a puppy lives in my monitor 🐾
+nine moods, one puppy.
+which number are you today? follow along for tomorrow's mood.
 
-실제 화면 녹화예요. 옮겨 줬더니 바로 하트가 나왔어요.
+오늘 기분은 몇 번이에요?
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #maltese #shibainu
+#desktoppet #puppy #maltese #photobooth #dogstagram
 ```
 
 ## 올리기 전 검토
