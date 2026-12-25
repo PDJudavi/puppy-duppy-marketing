@@ -41,7 +41,7 @@
 | 12/26 (토) | 12:00 | 릴스 (한국어) | [clone_ko](reels/clone_ko.mp4) | 우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요 |
 | 12/26 (토) | 20:00 | 릴스 (영어) | [ninecuts_en](reels/ninecuts_en.mp4) | a puppy lives in my monitor / which one are you today? |
 | 12/27 (일) | 12:00 | 릴스 (한국어) | [outfits_ko](reels/outfits_ko.mp4) | 몇 번이 제일 귀여워요? |
-| 12/27 (일) | 20:00 | 릴스 (영어) | [screen_en](reels/screen_en.mp4) | he was asleep over there / so I moved him next door / oh. hearts. / it says they got closer / guess I am the third wheel |
+| 12/27 (일) | 20:00 | 릴스 (영어) | [howto_en](reels/howto_en.mp4) | how to keep a puppy in your monitor / take a photo / fuss over every detail / send him to work / spend it all on outfits / let him up on your folders |
 | 12/28 (월) | 12:00 | 카드뉴스 6장 (영어) | [01_intro_en](cardnews/01_intro_en) | starting today, a puppy lives on my monitor |
 | 12/28 (월) | 20:00 | 릴스 (영어) | [nap_en](reels/nap_en.mp4) | first date. going great. / he fell asleep / second date is tomorrow |
 | 12/29 (화) | 12:00 | 릴스 (한국어) | [pickup_ko](reels/pickup_ko.mp4) | 잠깐 들었을 뿐인데 / 가 버렸어요 / 남은 애가 설명하래요 |
@@ -163,21 +163,22 @@ which number are you today? follow along for tomorrow's mood.
 
 ### 12/27 (일) 20:00 · 릴스 (영어)
 
-<img src="reels/screen_en_cover.jpg" width="150">
+<img src="reels/howto_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/screen_en.mp4](reels/screen_en.mp4)
-- 표지: [screen_en_cover.jpg](reels/screen_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): he was asleep over there / so I moved him next door / oh. hearts. / it says they got closer / guess I am the third wheel
+- 올릴 파일: [reels/howto_en.mp4](reels/howto_en.mp4)
+- 표지: [howto_en_cover.jpg](reels/howto_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): how to keep a puppy in your monitor / take a photo / fuss over every detail / send him to work / spend it all on outfits / let him up on your folders
 - 캡션: [captions/1227_2000.txt](captions/1227_2000.txt)
 
 ```text
-he was asleep, so I moved him next door 🐾
-real screen recording. I am the third wheel now. what should we call this couple?
+how to keep a puppy in your monitor, in 5 easy steps 🐾
+step 1 (photo to puppy) is still in the works. the rest is him being broke.
+which step would you be stuck on? follow along.
 
-실제 화면 녹화예요. 옮겨 줬더니 바로 하트가 나왔어요.
+퍼피두피는 이런 게임이에요. 사진으로 강아지 만들기는 준비 중이에요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #maltese #shibainu
+#desktoppet #puppy #maltese #cozygames #puppyduppy
 ```
 
 ### 12/28 (월) 12:00 · 카드뉴스 6장 (영어)
