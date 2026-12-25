@@ -74,7 +74,6 @@
 - 올릴 파일: [reels/screen_ko.mp4](reels/screen_ko.mp4)
 - 표지: [screen_ko_cover.jpg](reels/screen_ko_cover.jpg)
 - 화면 문구 (이미 들어 있음): 저기서 자고 있길래 / 옆자리로 옮겨 줬더니 / 벌써 하트 / 더 친해졌대요 / 저만 빼고 오늘부터 1일
-- 캡션: [captions/1225_1200.txt](captions/1225_1200.txt)
 
 ```text
 실제 화면 녹화입니다. 자는 애를 옆자리로 옮겨 줬더니 저만 빼고 오늘부터 1일이래요.
@@ -92,7 +91,6 @@
 - 올릴 파일: [reels/pawstar_en.mp4](reels/pawstar_en.mp4)
 - 표지: [pawstar_en_cover.jpg](reels/pawstar_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): a puppy lives in my monitor / better together
-- 캡션: [captions/1225_2000.txt](captions/1225_2000.txt)
 
 ```text
 a puppy lives in my monitor 🐾
@@ -112,7 +110,6 @@ who are your other four? tag them, and follow along.
 - 올릴 파일: [reels/clone_ko.mp4](reels/clone_ko.mp4)
 - 표지: [clone_ko_cover.jpg](reels/clone_ko_cover.jpg)
 - 화면 문구 (이미 들어 있음): 우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요
-- 캡션: [captions/1226_1200.txt](captions/1226_1200.txt)
 
 ```text
 사진을 찍어서 컴퓨터로 보냈더니 잠옷 입은 채로 나왔어요. 사진 장면은 AI로 만들었고, 사진으로 강아지 만들기는 아직 준비 중이에요.
@@ -130,7 +127,6 @@ who are your other four? tag them, and follow along.
 - 올릴 파일: [reels/ninecuts_en.mp4](reels/ninecuts_en.mp4)
 - 표지: [ninecuts_en_cover.jpg](reels/ninecuts_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): a puppy lives in my monitor / which one are you today?
-- 캡션: [captions/1226_2000.txt](captions/1226_2000.txt)
 
 ```text
 a puppy lives in my monitor 🐾
@@ -150,7 +146,6 @@ which number are you today? follow along for tomorrow's mood.
 - 올릴 파일: [reels/outfits_ko.mp4](reels/outfits_ko.mp4)
 - 표지: [outfits_ko_cover.jpg](reels/outfits_ko_cover.jpg)
 - 화면 문구 (이미 들어 있음): 몇 번이 제일 귀여워요?
-- 캡션: [captions/1227_1200.txt](captions/1227_1200.txt)
 
 ```text
 1번부터 20번까지 입혀 봤어요.
@@ -168,7 +163,6 @@ which number are you today? follow along for tomorrow's mood.
 - 올릴 파일: [reels/howto_en.mp4](reels/howto_en.mp4)
 - 표지: [howto_en_cover.jpg](reels/howto_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): how to keep a puppy in your monitor / take a photo / fuss over every detail / send him to work / spend it all on outfits / let him up on your folders
-- 캡션: [captions/1227_2000.txt](captions/1227_2000.txt)
 
 ```text
 how to keep a puppy in your monitor, in 5 easy steps 🐾
@@ -187,7 +181,6 @@ which step would you be stuck on? follow along.
 
 - 올릴 파일: [cardnews/01_intro_en](cardnews/01_intro_en) 의 1.jpg부터 6.jpg까지 순서대로
 - 화면 문구 (이미 들어 있음): starting today, a puppy lives on my monitor
-- 캡션: [captions/1228_1200.txt](captions/1228_1200.txt)
 
 ```text
 I finally got the puppy I never had. he moved into my monitor today 🐾
@@ -206,7 +199,6 @@ follow along, he's still settling in. what should I name him?
 - 올릴 파일: [reels/nap_en.mp4](reels/nap_en.mp4)
 - 표지: [nap_en_cover.jpg](reels/nap_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): first date. going great. / he fell asleep / second date is tomorrow
-- 캡션: [captions/1228_2000.txt](captions/1228_2000.txt)
 
 ```text
 first date. he fell asleep 🐾
@@ -225,7 +217,6 @@ filmed on my actual monitor. would you give him a second date?
 - 올릴 파일: [reels/pickup_ko.mp4](reels/pickup_ko.mp4)
 - 표지: [pickup_ko_cover.jpg](reels/pickup_ko_cover.jpg)
 - 화면 문구 (이미 들어 있음): 잠깐 들었을 뿐인데 / 가 버렸어요 / 남은 애가 설명하래요
-- 캡션: [captions/1229_1200.txt](captions/1229_1200.txt)
 
 ```text
 제 모니터를 직접 찍은 영상입니다. 잠깐 들었을 뿐인데 가 버렸어요.
@@ -243,7 +234,6 @@ filmed on my actual monitor. would you give him a second date?
 - 올릴 파일: [reels/nodog_en.mp4](reels/nodog_en.mp4)
 - 표지: [nodog_en_cover.jpg](reels/nodog_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): POV: you can't get a real dog / no space / no yard / no time / so he moved into my monitor / he read the lease / it says nothing about monitors
-- 캡션: [captions/1229_2000.txt](captions/1229_2000.txt)
 
 ```text
 POV: you can't get a real dog, so he moved into my monitor 🐾
@@ -262,7 +252,6 @@ he read the lease. it says nothing about monitors. what's your reason you can't 
 - 올릴 파일: [reels/nap_ko.mp4](reels/nap_ko.mp4)
 - 표지: [nap_ko_cover.jpg](reels/nap_ko_cover.jpg)
 - 화면 문구 (이미 들어 있음): 첫 데이트 분위기 좋아요 / 자네요 / 내일 또 보기로 했어요
-- 캡션: [captions/1230_1200.txt](captions/1230_1200.txt)
 
 ```text
 제 모니터를 직접 찍은 영상입니다. 첫 데이트인데 잠들었어요.
@@ -280,7 +269,6 @@ he read the lease. it says nothing about monitors. what's your reason you can't 
 - 올릴 파일: [reels/helper_en.mp4](reels/helper_en.mp4)
 - 표지: [helper_en_cover.jpg](reels/helper_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): I hired him to help me work / writing / meetings / paperwork / so I promoted him
-- 캡션: [captions/1230_2000.txt](captions/1230_2000.txt)
 
 ```text
 I hired him to help me work 🐾
@@ -298,7 +286,6 @@ zero tasks done, employee of the month anyway. what would you hire him for?
 
 - 올릴 파일: [cardnews/02_care](cardnews/02_care) 의 1.jpg부터 6.jpg까지 순서대로
 - 화면 문구 (이미 들어 있음): 밥 줄 때까지 안 비킵니다
-- 캡션: [captions/1231_1200.txt](captions/1231_1200.txt)
 
 ```text
 밥 달라고 비키질 않아서 먼저 먹였습니다. 간식까지 줬더니 배가 좀 나왔어요.
@@ -316,7 +303,6 @@ zero tasks done, employee of the month anyway. what would you hire him for?
 - 올릴 파일: [reels/jumps_en.mp4](reels/jumps_en.mp4)
 - 표지: [jumps_en_cover.jpg](reels/jumps_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): he has to jump over 2026 / so he trained. / hello, 2027.
-- 캡션: [captions/1231_2000.txt](captions/1231_2000.txt)
 
 ```text
 he had to jump over 2026 🐾
@@ -335,7 +321,6 @@ it took one bonk and some training. what are you jumping into next year?
 - 올릴 파일: [reels/jumps_ko.mp4](reels/jumps_ko.mp4)
 - 표지: [jumps_ko_cover.jpg](reels/jumps_ko_cover.jpg)
 - 화면 문구 (이미 들어 있음): 2026년을 넘어야 하는데 / 그래서 훈련했다 / 안녕, 2027
-- 캡션: [captions/0101_1200.txt](captions/0101_1200.txt)
 
 ```text
 2026년에 한 번 부딪히고, 훈련해서 넘었습니다. 새해 복 많이 받으세요.
@@ -353,7 +338,6 @@ it took one bonk and some training. what are you jumping into next year?
 - 올릴 파일: [reels/sheepsky_en.mp4](reels/sheepsky_en.mp4)
 - 표지: [sheepsky_en_cover.jpg](reels/sheepsky_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): a puppy lives in my monitor / happy year of the sheep
-- 캡션: [captions/0101_2000.txt](captions/0101_2000.txt)
 
 ```text
 a puppy lives in my monitor 🐾
@@ -373,7 +357,6 @@ who gets your new lockscreen? follow along for more in 2027.
 - 올릴 파일: [reels/someone_ko.mp4](reels/someone_ko.mp4)
 - 표지: [someone_ko_cover.jpg](reels/someone_ko_cover.jpg)
 - 화면 문구 (이미 들어 있음): 내 모니터에 누가 산다
-- 캡션: [captions/0102_1200.txt](captions/0102_1200.txt)
 
 ```text
 보고서 쓰는데 자꾸 쳐다봐서 결국 놀아 줬습니다.
@@ -391,7 +374,6 @@ who gets your new lockscreen? follow along for more in 2027.
 - 올릴 파일: [reels/day1_pomeranian_en.mp4](reels/day1_pomeranian_en.mp4)
 - 표지: [day1_pomeranian_en_cover.jpg](reels/day1_pomeranian_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): my cursor has a new best friend
-- 캡션: [captions/0102_2000.txt](captions/0102_2000.txt)
 
 ```text
 my cursor has a new best friend 🐾
@@ -410,7 +392,6 @@ follow for day 2.
 
 - 올릴 파일: [cardnews/03_closet](cardnews/03_closet) 의 1.jpg부터 6.jpg까지 순서대로
 - 화면 문구 (이미 들어 있음): 옷장에 옷이 167가지 있어요
-- 캡션: [captions/0103_1200.txt](captions/0103_1200.txt)
 
 ```text
 월요일 출근룩부터 정체를 숨기는 옷까지 있어요.
@@ -428,7 +409,6 @@ follow for day 2.
 - 올릴 파일: [reels/day2_beagle_en.mp4](reels/day2_beagle_en.mp4)
 - 표지: [day2_beagle_en_cover.jpg](reels/day2_beagle_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): don't move the window / he was sitting there
-- 캡션: [captions/0103_2000.txt](captions/0103_2000.txt)
 
 ```text
 day 2: beagle edition 🐾
@@ -447,7 +427,6 @@ follow for day 3.
 
 - 올릴 파일: [cardnews/04_training](cardnews/04_training) 의 1.jpg부터 6.jpg까지 순서대로
 - 화면 문구 (이미 들어 있음): "앉아!" 했는데 이래요
-- 캡션: [captions/0104_1200.txt](captions/0104_1200.txt)
 
 ```text
 앉으라고 했는데 놀자고 합니다. 맞게 했을 때 바로 칭찬하면 빨리 배워요.
@@ -465,7 +444,6 @@ follow for day 3.
 - 올릴 파일: [reels/cursorhunt_en.mp4](reels/cursorhunt_en.mp4)
 - 표지: [cursorhunt_en_cover.jpg](reels/cursorhunt_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): he spotted my cursor / 3, 2, 1 / missed / missed again / I needed that / so I got a second mouse / he got a second dog
-- 캡션: [captions/0104_2000.txt](captions/0104_2000.txt)
 
 ```text
 he caught my cursor, so I got a second mouse 🐾
@@ -483,7 +461,6 @@ he got a second dog. should I buy a third mouse?
 
 - 올릴 파일: [cardnews/05_overtime](cardnews/05_overtime) 의 1.jpg부터 6.jpg까지 순서대로
 - 화면 문구 (이미 들어 있음): 야근
-- 캡션: [captions/0105_1200.txt](captions/0105_1200.txt)
 
 ```text
 야근하는 친구에게 보내 주세요. 옆에서 자는 애라도 있으면 좀 낫습니다.
@@ -501,7 +478,6 @@ he got a second dog. should I buy a third mouse?
 - 올릴 파일: [reels/day3_corgi_en.mp4](reels/day3_corgi_en.mp4)
 - 표지: [day3_corgi_en_cover.jpg](reels/day3_corgi_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): short legs, very busy / okay. done.
-- 캡션: [captions/0105_2000.txt](captions/0105_2000.txt)
 
 ```text
 day 3: corgi edition 🐾
@@ -521,7 +497,6 @@ follow for day 4.
 - 올릴 파일: [reels/closet_ko.mp4](reels/closet_ko.mp4)
 - 표지: [closet_ko_cover.jpg](reels/closet_ko_cover.jpg)
 - 화면 문구 (이미 들어 있음): 옷이 167벌 있는데 / 입을 게 없대요 / 결국 이거 하나
-- 캡션: [captions/0106_1200.txt](captions/0106_1200.txt)
 
 ```text
 옷이 167벌인데 입을 게 없대요. 어디서 많이 본 모습입니다.
@@ -539,7 +514,6 @@ follow for day 4.
 - 올릴 파일: [reels/ignored_en.mp4](reels/ignored_en.mp4)
 - 표지: [ignored_en_cover.jpg](reels/ignored_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): POV: you ignore him for 5 minutes / he's fine / he's not fine / one bone later / we are good again / this is his 4th bone today
-- 캡션: [captions/0106_2000.txt](captions/0106_2000.txt)
 
 ```text
 POV: you ignore him for 5 minutes 🐾
@@ -557,7 +531,6 @@ I think he does this on purpose. how long can you ignore this face?
 
 - 올릴 파일: [cardnews/06_faces](cardnews/06_faces) 의 1.jpg부터 6.jpg까지 순서대로
 - 화면 문구 (이미 들어 있음): 얼굴
-- 캡션: [captions/0107_1200.txt](captions/0107_1200.txt)
 
 ```text
 이 얼굴이 하루 종일 화면 구석에서 저를 봅니다.
@@ -575,7 +548,6 @@ I think he does this on purpose. how long can you ignore this face?
 - 올릴 파일: [reels/day4_maltese_en.mp4](reels/day4_maltese_en.mp4)
 - 표지: [day4_maltese_en_cover.jpg](reels/day4_maltese_en_cover.jpg)
 - 화면 문구 (이미 들어 있음): he wants a 30-second break / he takes it very seriously
-- 캡션: [captions/0107_2000.txt](captions/0107_2000.txt)
 
 ```text
 day 4: maltese edition 🐾
