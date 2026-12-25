@@ -524,10 +524,10 @@ he got a second dog. should I buy a third mouse?
 
 ```text
 day 3: corgi edition 🐾
-he had one lap to run and ran three. where do you think he was going?
+he chased my cursor for three laps. who do you think won?
 follow for day 4.
 
-다리는 짧고 마음은 급해요.
+마우스를 따라 세 바퀴를 뛰었어요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
 #desktoppet #puppy #corgi

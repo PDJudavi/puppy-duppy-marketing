@@ -1,71 +1,87 @@
-# 다음에 올릴 것 3개, 위에서부터 순서대로 (한국 시간)
+# 다음에 올릴 것 4개, 위에서부터 순서대로 (한국 시간)
 
 이미 올린 것: 12/22 소개 카드뉴스 한국어판, 12/23 00:50 POV: a puppy lives in my monitor (릴스 영어), 12/23 18:39 네컷 영어판 (fourcuts_en)
 
-## 1. 12/23 (수) 23:00 · 릴스 (영어)
+## 1. 12/25 (금) 12:00 · 릴스 (한국어)
 
-what if your dog lived on your screen? / so I sent his photo / he came out. / he lives here now
+저기서 자고 있길래 / 옆자리로 옮겨 줬더니 / 벌써 하트 / 더 친해졌대요 / 저만 빼고 오늘부터 1일
 
-<img src="reels/clone_en_cover.jpg" width="240">
+<img src="reels/screen_ko_cover.jpg" width="240">
 
-- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/clone_en.mp4
-- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/clone_en_cover.jpg
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/screen_ko.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/screen_ko_cover.jpg
 
 캡션 (그대로 붙여 넣기)
 
 ```text
-what if your dog lived on your screen? 🐾
-turning a photo into a puppy is still in the works. what's your dog's name?
+실제 화면 녹화입니다. 자는 애를 옆자리로 옮겨 줬더니 저만 빼고 오늘부터 1일이래요.
+이 커플 이름 좀 지어 주세요.
 
-사진 장면은 AI로 만들었고, 사진으로 강아지 만들기는 준비 중이에요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #maltese #dogsofinstagram
+#퍼피두피 #말티즈 #시바견 #강아지
 ```
 
-## 2. 12/24 (목) 12:00 · 카드뉴스 6장
+## 2. 12/25 (금) 20:00 · 릴스 (영어)
 
-올해 산타는 얘네가 와요
+he has 167 outfits / and nothing to wear / he went with this.
 
-<img src="cardnews/01_santa/1.jpg" width="240">
+<img src="reels/closet_en_cover.jpg" width="240">
 
-- 그림 1: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/cardnews/01_santa/1.jpg
-- 그림 2: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/cardnews/01_santa/2.jpg
-- 그림 3: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/cardnews/01_santa/3.jpg
-- 그림 4: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/cardnews/01_santa/4.jpg
-- 그림 5: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/cardnews/01_santa/5.jpg
-- 그림 6: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/cardnews/01_santa/6.jpg
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/closet_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/closet_en_cover.jpg
 
 캡션 (그대로 붙여 넣기)
 
 ```text
-뿔을 쓰고, 코를 달고, 옷과 부츠까지. 네 가지를 모으면 썰매가 열려요.
-오늘도 일하는 분이 있다면 이 산타를 보내 주세요. 누구에게 보내실래요?
+167 outfits and nothing to wear 🐾
+which number would you have picked, 1 to 8?
 
+옷이 많아도 입을 게 없대요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#퍼피두피 #크리스마스 #강아지 #바탕화면꾸미기
+#desktoppet #puppy #bichonfrise #dogfashion
 ```
 
-## 3. 12/24 (목) 20:00 · 릴스 (영어)
+## 3. 12/26 (토) 12:00 · 릴스 (한국어)
 
-Santa outsourced delivery / they get paid in treats
+우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요
 
-<img src="reels/santa_en_cover.jpg" width="240">
+<img src="reels/clone_ko_cover.jpg" width="240">
 
-- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/santa_en.mp4
-- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/santa_en_cover.jpg
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/clone_ko.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/clone_ko_cover.jpg
 
 캡션 (그대로 붙여 넣기)
 
 ```text
-santa outsourced delivery to puppies 🐾
-what should we leave out for them tonight?
+사진을 찍어서 컴퓨터로 보냈더니 잠옷 입은 채로 나왔어요. 사진 장면은 AI로 만들었고, 사진으로 강아지 만들기는 아직 준비 중이에요.
+그 집 강아지는 이름이 뭐예요?
 
-올해 산타는 얘네가 와요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #christmas #santa
+#퍼피두피 #우리집강아지 #말티즈 #강아지
+```
+
+## 4. 12/26 (토) 20:00 · 릴스 (영어)
+
+he was asleep over there / so I moved him next door / oh. hearts. / it says they got closer / guess I am the third wheel
+
+<img src="reels/screen_en_cover.jpg" width="240">
+
+- 영상: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/screen_en.mp4
+- 표지: https://raw.githubusercontent.com/PDJudavi/puppy-duppy-marketing/main/reels/screen_en_cover.jpg
+
+캡션 (그대로 붙여 넣기)
+
+```text
+he was asleep, so I moved him next door 🐾
+real screen recording. I am the third wheel now. what should we call this couple?
+
+실제 화면 녹화예요. 옮겨 줬더니 바로 하트가 나왔어요.
+3D로 만든 강아지예요. 모바일도 있어요!
+
+#desktoppet #puppy #maltese #shibainu
 ```
 
 ## 올리기 전 검토
