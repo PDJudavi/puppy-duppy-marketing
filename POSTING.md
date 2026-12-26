@@ -1,4 +1,4 @@
-# 게시 지시서 (12/25 (금) ~ 1/7 (목))
+# 게시 지시서 (12/26 (토) ~ 1/7 (목))
 
 이 문서대로 **올리기만** 하면 됩니다. 영상, 그림, 문구는 모두 완성본입니다.
 
@@ -9,7 +9,7 @@
 ## 올리는 방법
 
 1. 날짜와 시각(한국 시간)에 맞춰 아래 파일을 그대로 올립니다. 자르기, 필터, 자막, 스티커를 더하지 않습니다.
-2. 캡션은 회색 칸의 글을 그대로 붙여 넣습니다. 번역하거나 줄이거나 덧붙이지 않습니다. 특히 "내 강아지 사진으로 데스크탑 펫 만들기"처럼 **사진으로 강아지를 만들 수 있다는 말은 쓰지 않습니다.** 아직 준비 중인 기능입니다.
+2. 캡션은 회색 칸의 글을 그대로 붙여 넣습니다. 번역하거나 줄이거나 덧붙이지 않습니다. 특히 "내 강아지 사진으로 데스크탑 펫 만들기"처럼 **사진으로 강아지를 만들 수 있다는 말은 쓰지 않습니다.** 그런 기능은 없습니다.
 3. 릴스는 표지 그림을 꼭 지정하고, "피드에도 공유"를 켭니다.
 4. **AI 표시를 켭니다.** 진짜 강아지로 보일 수 있는 3D 영상입니다.
 5. 영상에는 소리가 없습니다. 계정에서 쓸 수 있는 음원 가운데 120BPM 안팎의 밝은 곡을 작게 넣습니다. 박자가 0.5초마다 맞습니다. 음원을 고르기 어려우면 소리 없이 올립니다.
@@ -36,18 +36,15 @@
 
 | 날짜 | 시각 | 종류 | 파일 | 화면 문구 |
 |---|---|---|---|---|
-| 12/25 (금) | 12:00 | 릴스 (한국어) | [screen_ko](reels/screen_ko.mp4) | 저기서 자고 있길래 / 옆자리로 옮겨 줬더니 / 벌써 하트 / 더 친해졌대요 / 저만 빼고 오늘부터 1일 |
-| 12/25 (금) | 20:00 | 릴스 (영어) | [pawstar_en](reels/pawstar_en.mp4) | a puppy lives in my monitor / better together |
-| 12/26 (토) | 12:00 | 릴스 (한국어) | [clone_ko](reels/clone_ko.mp4) | 우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요 |
 | 12/26 (토) | 20:00 | 릴스 (영어) | [ninecuts_en](reels/ninecuts_en.mp4) | a puppy lives in my monitor / which one are you today? |
 | 12/27 (일) | 12:00 | 릴스 (한국어) | [outfits_ko](reels/outfits_ko.mp4) | 몇 번이 제일 귀여워요? |
-| 12/27 (일) | 20:00 | 릴스 (영어) | [howto_en](reels/howto_en.mp4) | how to keep a puppy in your monitor / take a photo / fuss over every detail / send him to work / spend it all on outfits / let him up on your folders |
+| 12/27 (일) | 20:00 | 릴스 (영어) | [howto_en](reels/howto_en.mp4) | a puppy lives in my monitor / how to keep him, in 5 steps / make him yours / try to pick just one / send him to work / spend it all on outfits / let him up on your folders |
 | 12/28 (월) | 12:00 | 카드뉴스 6장 (영어) | [01_intro_en](cardnews/01_intro_en) | starting today, a puppy lives on my monitor |
-| 12/28 (월) | 20:00 | 릴스 (영어) | [nap_en](reels/nap_en.mp4) | first date. going great. / he fell asleep / second date is tomorrow |
+| 12/28 (월) | 20:00 | 릴스 (영어) | [sunrise_en](reels/sunrise_en.mp4) | a puppy lives in my monitor / POV: I stayed up till sunrise. / he stayed with me. |
 | 12/29 (화) | 12:00 | 릴스 (한국어) | [pickup_ko](reels/pickup_ko.mp4) | 잠깐 들었을 뿐인데 / 가 버렸어요 / 남은 애가 설명하래요 |
-| 12/29 (화) | 20:00 | 릴스 (영어) | [nodog_en](reels/nodog_en.mp4) | POV: you can't get a real dog / no space / no yard / no time / so he moved into my monitor / he read the lease / it says nothing about monitors |
+| 12/29 (화) | 20:00 | 릴스 (영어) | [dance_en](reels/dance_en.mp4) | a puppy lives in my monitor |
 | 12/30 (수) | 12:00 | 릴스 (한국어) | [nap_ko](reels/nap_ko.mp4) | 첫 데이트 분위기 좋아요 / 자네요 / 내일 또 보기로 했어요 |
-| 12/30 (수) | 20:00 | 릴스 (영어) | [helper_en](reels/helper_en.mp4) | I hired him to help me work / writing / meetings / paperwork / so I promoted him |
+| 12/30 (수) | 20:00 | 릴스 (영어) | [nodog_en](reels/nodog_en.mp4) | POV: you can't get a real dog / no space / no yard / no time / so he moved into my monitor / he read the lease / it says nothing about monitors |
 | 12/31 (목) | 12:00 | 카드뉴스 6장 | [02_care](cardnews/02_care) | 밥 줄 때까지 안 비킵니다 |
 | 12/31 (목) | 20:00 | 릴스 (영어) | [jumps_en](reels/jumps_en.mp4) | he has to jump over 2026 / so he trained. / hello, 2027. |
 | 1/1 (금) | 12:00 | 릴스 (한국어) | [jumps_ko](reels/jumps_ko.mp4) | 2026년을 넘어야 하는데 / 그래서 훈련했다 / 안녕, 2027 |
@@ -113,59 +110,6 @@
 
 ## 날짜별 파일과 캡션
 
-### 12/25 (금) 12:00 · 릴스 (한국어)
-
-<img src="reels/screen_ko_cover.jpg" width="150">
-
-- 올릴 파일: [reels/screen_ko.mp4](reels/screen_ko.mp4)
-- 표지: [screen_ko_cover.jpg](reels/screen_ko_cover.jpg)
-- 화면 문구 (이미 들어 있음): 저기서 자고 있길래 / 옆자리로 옮겨 줬더니 / 벌써 하트 / 더 친해졌대요 / 저만 빼고 오늘부터 1일
-
-```text
-실제 화면 녹화입니다. 자는 애를 옆자리로 옮겨 줬더니 저만 빼고 오늘부터 1일이래요.
-이 커플 이름 좀 지어 주세요.
-
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#퍼피두피 #말티즈 #시바견 #강아지
-```
-
-### 12/25 (금) 20:00 · 릴스 (영어)
-
-<img src="reels/pawstar_en_cover.jpg" width="150">
-
-- 올릴 파일: [reels/pawstar_en.mp4](reels/pawstar_en.mp4)
-- 표지: [pawstar_en_cover.jpg](reels/pawstar_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): a puppy lives in my monitor / better together
-
-```text
-a puppy lives in my monitor 🐾
-it takes five to make a star.
-who are your other four? tag them, and follow along.
-
-다섯이 앞발을 모으면 별이 돼요.
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#desktoppet #puppy #maltese #bettertogether #dogstagram
-```
-
-### 12/26 (토) 12:00 · 릴스 (한국어)
-
-<img src="reels/clone_ko_cover.jpg" width="150">
-
-- 올릴 파일: [reels/clone_ko.mp4](reels/clone_ko.mp4)
-- 표지: [clone_ko_cover.jpg](reels/clone_ko_cover.jpg)
-- 화면 문구 (이미 들어 있음): 우리 집 강아지가 모니터에 산다면 / 찍어서 보냈더니 / 나왔다 / 이제 여기 살아요
-
-```text
-사진을 찍어서 컴퓨터로 보냈더니 잠옷 입은 채로 나왔어요. 사진 장면은 AI로 만들었고, 사진으로 강아지 만들기는 아직 준비 중이에요.
-그 집 강아지는 이름이 뭐예요?
-
-3D로 만든 강아지예요. 모바일도 있어요!
-
-#퍼피두피 #우리집강아지 #말티즈 #강아지
-```
-
 ### 12/26 (토) 20:00 · 릴스 (영어)
 
 <img src="reels/ninecuts_en_cover.jpg" width="150">
@@ -208,14 +152,14 @@ which number are you today? follow along for tomorrow's mood.
 
 - 올릴 파일: [reels/howto_en.mp4](reels/howto_en.mp4)
 - 표지: [howto_en_cover.jpg](reels/howto_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): how to keep a puppy in your monitor / take a photo / fuss over every detail / send him to work / spend it all on outfits / let him up on your folders
+- 화면 문구 (이미 들어 있음): a puppy lives in my monitor / how to keep him, in 5 steps / make him yours / try to pick just one / send him to work / spend it all on outfits / let him up on your folders
 
 ```text
-how to keep a puppy in your monitor, in 5 easy steps 🐾
-step 1 (photo to puppy) is still in the works. the rest is him being broke.
+a puppy lives in my monitor 🐾
+5 steps to keep him. I spent 45 minutes on step 1.
 which step would you be stuck on? follow along.
 
-퍼피두피는 이런 게임이에요. 사진으로 강아지 만들기는 준비 중이에요.
+퍼피두피는 이런 게임이에요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
 #desktoppet #puppy #maltese #cozygames #puppyduppy
@@ -240,20 +184,21 @@ follow along, he's still settling in. what should I name him?
 
 ### 12/28 (월) 20:00 · 릴스 (영어)
 
-<img src="reels/nap_en_cover.jpg" width="150">
+<img src="reels/sunrise_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/nap_en.mp4](reels/nap_en.mp4)
-- 표지: [nap_en_cover.jpg](reels/nap_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): first date. going great. / he fell asleep / second date is tomorrow
+- 올릴 파일: [reels/sunrise_en.mp4](reels/sunrise_en.mp4)
+- 표지: [sunrise_en_cover.jpg](reels/sunrise_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): a puppy lives in my monitor / POV: I stayed up till sunrise. / he stayed with me.
 
 ```text
-first date. he fell asleep 🐾
-filmed on my actual monitor. would you give him a second date?
+a puppy lives in my monitor 🐾
+I stayed up till sunrise. he stayed with me.
+who keeps you company at 5 am? follow along, he is just getting settled.
 
-첫 데이트에서 잠들었어요.
+새벽까지 같이 버텨 줬어요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #shibainu #maltese
+#desktoppet #puppy #maltese #dogstagram
 ```
 
 ### 12/29 (화) 12:00 · 릴스 (한국어)
@@ -275,20 +220,20 @@ filmed on my actual monitor. would you give him a second date?
 
 ### 12/29 (화) 20:00 · 릴스 (영어)
 
-<img src="reels/nodog_en_cover.jpg" width="150">
+<img src="reels/dance_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/nodog_en.mp4](reels/nodog_en.mp4)
-- 표지: [nodog_en_cover.jpg](reels/nodog_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): POV: you can't get a real dog / no space / no yard / no time / so he moved into my monitor / he read the lease / it says nothing about monitors
+- 올릴 파일: [reels/dance_en.mp4](reels/dance_en.mp4)
+- 표지: [dance_en_cover.jpg](reels/dance_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): a puppy lives in my monitor
 
 ```text
-POV: you can't get a real dog, so he moved into my monitor 🐾
-he read the lease. it says nothing about monitors. what's your reason you can't have a dog?
+he heard music. this is his whole routine now 🐾
+what song is he dancing to?
 
-계약서에 모니터 얘기는 없대요.
+음악이 나오면 이래요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #pomeranian #nopets
+#desktoppet #puppy #maltese #dancingdog #dogstagram
 ```
 
 ### 12/30 (수) 12:00 · 릴스 (한국어)
@@ -310,20 +255,20 @@ he read the lease. it says nothing about monitors. what's your reason you can't 
 
 ### 12/30 (수) 20:00 · 릴스 (영어)
 
-<img src="reels/helper_en_cover.jpg" width="150">
+<img src="reels/nodog_en_cover.jpg" width="150">
 
-- 올릴 파일: [reels/helper_en.mp4](reels/helper_en.mp4)
-- 표지: [helper_en_cover.jpg](reels/helper_en_cover.jpg)
-- 화면 문구 (이미 들어 있음): I hired him to help me work / writing / meetings / paperwork / so I promoted him
+- 올릴 파일: [reels/nodog_en.mp4](reels/nodog_en.mp4)
+- 표지: [nodog_en_cover.jpg](reels/nodog_en_cover.jpg)
+- 화면 문구 (이미 들어 있음): POV: you can't get a real dog / no space / no yard / no time / so he moved into my monitor / he read the lease / it says nothing about monitors
 
 ```text
-I hired him to help me work 🐾
-zero tasks done, employee of the month anyway. what would you hire him for?
+POV: you can't get a real dog, so he moved into my monitor 🐾
+he read the lease. it says nothing about monitors. what's your reason you can't have a dog?
 
-도와준다더니 승진만 했어요.
+계약서에 모니터 얘기는 없대요.
 3D로 만든 강아지예요. 모바일도 있어요!
 
-#desktoppet #puppy #maltese #worklife
+#desktoppet #puppy #pomeranian #nopets
 ```
 
 ### 12/31 (목) 12:00 · 카드뉴스 6장
@@ -476,7 +421,7 @@ follow for day 3.
 
 ```text
 앉으라고 했는데 놀자고 합니다. 맞게 했을 때 바로 칭찬하면 빨리 배워요.
-제일 먼저 가르치고 싶은 재주는요?
+제일 먼저 가르치고 싶은 개인기는요?
 
 3D로 만든 강아지예요. 모바일도 있어요!
 
